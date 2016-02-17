@@ -8,8 +8,25 @@ It is highly recommended to get in touch with us early. This gives us the opport
 
 layerJS and AngularJS complement each other very well. While layerJS defines which parts of a site or app are shown when and how, AngularJS defines the changes of the content due to changes in the underlying data models. Both frameworks are based on HTML markup to which functionality is connected through model binding based on data attributes. 
 
-AngularJS knows a mechanism called "views" which works like a simplified version of layerJS Stage-Frame concept. One goal will be to allow layerJS to take over this function in Angular projects. Furthermore, if new content is retrieved and added as additional layerJS frames to the site, Angular and layerJS need to sync each other in order to correctly render the new content. 
+AngularJS knows a mechanism called "views" which works like a simplified version of layerJS' Stage-Frame concept. One goal will be to allow layerJS to take over this function in Angular projects. Furthermore, if new content is retrieved and added as additional layerJS frames to the site, Angular and layerJS need to sync each other in order to correctly render the new content. 
 
 ## Idea 2: Advanced navigation gestures ##
 
+layerJS supports triggering frame transitions through gestures. Examples are pulling in a menu from the top or switching through app screens with left and right swipes. 
+
+The goal will be to implement a unified gesture handling that captures the user intend (e.g. a left swipe) independently whether the users uses a touch screen, the touchpad or a mouse. 
+
+The gesture handling should further be fluent in a way that for example scrolling and swiping to the next frame can be performed seamlessly with a single gesture. Also skipping to many frames with quick subsequent gestures should be possible without breaks.
+
+## Idea 3: Layer Layouts ##
+
+Transitions occur between frames of the same layer. Currently, layerJS support only transition involving two frames. For that the new frame will be placed on the transitions starting position and both frames will be animated until they reach the transitions final positions. 
+
+layerJS is extensible supporting layout engines for layers. Such layouts can modify the positions (or 3d transforms) of all frames in a layer during transitions. 
+
+The goal will be to develop a layer layout that supports transitions between frames fixed on a 2D layer. This will support transitions known from presentation software like Prezi inlcuding moves, rotations and zoom on a 2D layer. 
+
+Another layout could create a cover flow where frames are shown in a 3D stack with the current frame in the foreground. Transitions will then flip through the stack to the target frame animating all other frames as well.
+
+## Idea 4: Wordpress theme support ##
 
