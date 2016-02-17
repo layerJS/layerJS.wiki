@@ -6,5 +6,10 @@ It is highly recommended to get in touch with us early. This gives us the opport
 
 ## Idea 1: Angular.js integration ##
 
-layerJS and AngularJS are perfect partners. While layerJS defines which parts of a site or app are shown when and how, AngularJS defines the changes of the content due to changes in the underlying data models. Both frameworks start with a HTML markup to which functionality is connected through model binding. 
+layerJS and AngularJS complement each other very well. While layerJS defines which parts of a site or app are shown when and how, AngularJS defines the changes of the content due to changes in the underlying data models. Both frameworks are based on HTML markup to which functionality is connected through model binding based on data attributes. 
+
+AngularJS knows a mechanism called "views" which works like a simplified version of layerJS Stage-Frame concept. One goal will be to allow layerJS to take over this function in Angular projects. Furthermore, if new content is retrieved and added as additional layerJS frames to the site, Angular and layerJS need to sync each other in order to correctly render the new content. 
+
+## Idea 2: Advanced navigation gestures ##
+
 
