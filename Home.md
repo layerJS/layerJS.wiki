@@ -1,42 +1,68 @@
-# Welcome
+# Introduction #
 
-Welcome to your wiki! This is the default page we've installed for your convenience. Go ahead and edit it.
+layerJS is an open source Javascript UX (User Experience) library allowing intuitive, mobile app-like experiences for web apps and websites. It follows the idea that any kind of interactive web content can be realized by placing media elements on moving layers.
 
-## Wiki features
+layerJS introduces the Stage-Frame concept. Frames are arbitrary HTML fragments - the content of your site - that can be fit into Stages (viewports) dynamically. The root Stage is usually the browser window and its Frames represent sub pages or app screens. Frames can be exchanged within Stages using animated transitions like swipes, fades or 3D transitions. Stages and Frames can be nested such that a slider can exists within an animated frame. Frames can be placed on overlapping layers allowing effects like floating menus or parallax backgrounds.
 
-This wiki uses the [Markdown](http://daringfireball.net/projects/markdown/) syntax.
+layerJS has been developed as a lean library that goes out of your way when it is not needed. You can use any framework to build your website or app and just use layerJS to do the Frame transitions. layerJS also does not break the linking-paradigm of the web. Switching Frames within Stages changes the URL. This also supports using relative links to trigger Frame transition.
 
-The wiki itself is actually a mercurial repository, which means you can clone it, edit it locally/offline, add images or any other file type, and push it back to us. It will be live immediately.
+layerJS supports directional touch and touchpad gestures to trigger transitions.  Use your fingers to pull down menus or swipe through a list of sub pages. Transitions can further be triggered through API calls or above mentioned links.
 
-Go ahead and try:
+## Quickstart ##
 
+In the simplest case layerJS will fit a frame which exists on a layer into a single stage
 ```
-$ hg clone https://layerjs@bitbucket.org/layerjs/layerjs/wiki
-```
-
-Wiki pages are normal files, with the .md extension. You can edit them locally, as well as creating new ones.
-
-## Syntax highlighting
-
-
-You can also highlight snippets of text (we use the excellent [Pygments][] library).
-
-[Pygments]: http://pygments.org/
-
-
-Here's an example of some Python code:
-
-```
-#!python
-
-def wiki_rocks(text):
-    formatter = lambda t: "funky"+t
-    return formatter(text)
+<div data-wl-type="stage">
+    <div data-wl-type="layer" data-wl-defaultFrame="main" >
+        <div data-wl-type="frame" data-wl-name="main" data-wl-fitTo="width" data-wl-startPostion="top" width="1440">
+            … your HTML code …
+        </div>
+    </div>
+</div>
 ```
 
+The above example will fit the fixed-width frame 'main' into the stage (whose site can be set by regular CSS) by scaling it such that the frame's width fits the stage's width. There is many other fitting types available.
 
-You can check out the source of this page to see how that's done, and make sure to bookmark [the vast library of Pygment lexers][lexers], we accept the 'short name' or the 'mimetype' of anything in there.
-[lexers]: http://pygments.org/docs/lexers/
+In the above example layerJS wouldn't support any transitions between frames until there is another frame available in the same layer:
 
+```
+<div data-wl-type="stage">
+    <div id="layer1" data-wl-type="layer" data-wl-defaultFrame="main" >
+        <div data-wl-type="frame" data-wl-name="main" data-wl-fitTo="width" data-wl-startPostion="top" width="1440">
+            … your HTML code for frame 'main'…
+        </div>
+        <div data-wl-type="frame" data-wl-name="second" data-wl-fitTo="width" data-wl-startPostion="top" width="1440">
+            … your HTML code for frame 'second'…
+        </div>
+    </div>
+</div>
+```
 
-Have fun!
+layerJS can now be used to trigger transitions between the two frames:
+```
+WL.init();
+WL.select('#layer1').transitionTo('second',{type: 'left'});
+```
+
+above code example will trigger a 'swipe left' transition between the two frames.
+
+## How to build ##
+
+Building layerjs requires nodejs and npm. Necessary node packages can be installed using:
+```
+npm install
+```
+
+The build process can be started using
+```
+npm run build
+```
+which automatically runs all unit tests via `npm test`. The result can be found in the `./dist` directory.
+
+## How to contribute ##
+
+layerJS is in alpha currently so things still change. It's best to get in contact with us at [developers@layerjs.org](mailto:developers@layerjs.org) and discuss your ideas.
+
+Of course it is possible to fork the repo and submit pull requests.
+
+In order to have your code included into the layerJS framework you need to sign our [Harmony Code Contribution agreement](Contribution.md) which allows us to additionally license layerJS under other license terms in future. [Learn more about Harmony agreements.](harmonyagreements.org)
