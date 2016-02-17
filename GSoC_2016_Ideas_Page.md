@@ -4,7 +4,7 @@ layerJS applies for Google Summer of Code 2016. This page gives an overview abou
 
 It is highly recommended to get in touch with us early. This gives us the opportunity to get to know you and lets you ask us detailed questions about the project and its goals. Please contact us via [developers@layerjs.org](mailto:developers@layerjs.org).
 
-## Idea 1: Angular.js integration ##
+## Idea 1: AngularJS integration ##
 
 layerJS and AngularJS complement each other very well. While layerJS defines which parts of a site or app are shown when and how, AngularJS defines the changes of the content due to changes in the underlying data models. Both frameworks are based on HTML markup to which functionality is connected through model binding based on data attributes. 
 
@@ -30,3 +30,9 @@ Another layout could create a cover flow where frames are shown in a 3D stack wi
 
 ## Idea 4: Wordpress theme support ##
 
+Wordpress is one of the most used hosting platforms for websites. It would be great for Wordpress developers to pep up their themes with some layerJS interactivity. 
+
+The goal will be to create a sample wordpress theme that takes advantage of layerJS Stage-Frame concept. Menus and Posts should be rendered on separate frames in different layers. New content needs to be loaded dynamically, potentially be split into parts and added as new frames. 
+
+This should be done without modifying wordpress itself, but rather by injecting layerJS and glue code into the theme.
+ 
