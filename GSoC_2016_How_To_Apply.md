@@ -1,6 +1,6 @@
 # How To Apply #
 
-Please get in touch with us as soon as possible before the application deadline. This will help you to find out whether layerJS is the right project for you and help us to get to know you, your motivation and your skills in advance. 
+Please get in touch with us as soon as possible before the application deadline (Why not now?). This will help you to find out whether layerJS is the right project for you and help us to get to know you, your motivation and your skills in advance. 
 
 The first step is just to say hello on our [developers list](mailto:developers@layerjs.org). You can keep communicating with us through that list or use our slack channel (we'll invite you)
 
