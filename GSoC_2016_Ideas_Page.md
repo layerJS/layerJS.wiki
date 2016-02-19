@@ -4,6 +4,8 @@ layerJS applies for Google Summer of Code 2016. This page gives an overview abou
 
 It is highly recommended to get in touch with us early. This gives us the opportunity to get to know you and lets you ask us detailed questions about the project and its goals. Please contact us via [developers@layerjs.org](mailto:developers@layerjs.org).
 
+Checkout our [How to apply](GSoC_2016_How_To_Apply.md) guide.
+
 ## Idea 1: AngularJS integration ##
 
 layerJS and AngularJS complement each other very well. While layerJS defines which parts of a site or app are shown when and how, AngularJS defines the changes of the content due to changes in the underlying data models. Both frameworks are based on HTML markup to which functionality is connected through model binding based on data attributes. 
