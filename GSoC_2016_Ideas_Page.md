@@ -4,7 +4,7 @@ layerJS applies for Google Summer of Code 2016. This page gives an overview abou
 
 It is highly recommended to get in touch with us early. This gives us the opportunity to get to know you and lets you ask us detailed questions about the project and its goals. Please contact us via [developers@layerjs.org](mailto:developers@layerjs.org).
 
-Checkout our [How to apply](GSoC_2016_How_To_Apply.md) guide.
+Checkout our [How to apply](GSoC_2016_How_To_Apply) guide.
 
 ## Idea 1: AngularJS integration ##
 
