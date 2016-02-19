@@ -2,7 +2,7 @@
 
 This fiddle shows a sample HTML page.
 
-[http://jsfiddle.net/thomnah/gndx64nd/2](http://jsfiddle.net/thomnah/gndx64nd/2/)
+[http://jsfiddle.net/thomnah/gndx64nd/3](http://jsfiddle.net/thomnah/gndx64nd/3/)
 
 There are two "frames" (green) and one "stage" (blue). The two frames are thought to be fixed to a plane, i.e. if the plane is moved, scaled or rotated, the two frames move in sync. 
 
