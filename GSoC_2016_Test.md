@@ -15,7 +15,7 @@ Store the geometries of the stage and the frames in data structures such that th
 Create two buttons "transform to frame 1" and "transform to frame 2" that trigger the calculation and transformation.
 
 The kind of transform that should be programmed is in principle shown in this demo
-[http://testdemo.layerjs.com](http://testdemo.layerjs.com)
+[http://testdemo.layerjs.com](http://testdemo.layerjs.com).
 Click on the green rectangles to start the transitions.
 
 
