@@ -1,0 +1,5 @@
+Please get in touch with us as soon as possible before the application deadline. This will help you to find out whether layerJS is the right project for you and help us to get to know you, your motivation and your skills in advance. 
+
+The first step is just to say hello on our [developers list](mailto:developers@layerjs.org). You can keep communicating with us through that list or use our slack channel (we'll invite you)
+
+Check out our [ideas page](https://bitbucket.org/layerjs/layerjs/wiki/GSoC_2016_Ideas_Page) to learn which projects are available this summer. Furthermore we have prepared a [test]() that shows you (and us) whether typical layerJS coding problems are your thing :) 
