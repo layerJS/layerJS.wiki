@@ -24,4 +24,4 @@ Click on the green rectangles to start the transitions.
 Write a test (preferably in jasmine) that tests the behaviour of the function (without the DOM).
 
 
-if you have any questions fell free to contact us through [developers@layerjs.org](developers@layerjs.org) or Slack.
+if you have any questions fell free to contact us through [developers@layerjs.org](mailto:developers@layerjs.org) or Slack.
