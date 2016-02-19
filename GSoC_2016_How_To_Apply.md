@@ -8,7 +8,7 @@ Check out our [ideas page](https://bitbucket.org/layerjs/layerjs/wiki/GSoC_2016_
 
 The application process will run through your GSoC account where you submit your work proposal. You are absolutely invited to discuss your proposal with us in advance. 
 
-Once you've been accepted we need you to sign layerJS' code contribution agreement so that we can eventually include your contribution into the main branch. 
+Once you've been accepted we need you to sign layerJS' [code contribution](https://bitbucket.org/layerjs/layerjs/wiki/Contribution.md) agreement so that we can include your contribution into the main branch. 
 
 Happy to hear from you!
 The layerJS Team
