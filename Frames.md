@@ -15,6 +15,7 @@ Here you can define a name for the frame so layerjs can identify frames.
 
 ## data-wl-fit-to
 Because the dimensions of the frame doesn't always match the dimensions of the frame, we can specify which fitting strategy it used to adapt the frame to his stage. It's default value is "width".
+
 - Scale
 - Elastic
 - Responsive
@@ -66,7 +67,9 @@ A "responsive-width" value will give the frame width  the same as the stage widt
 
 ## data-wl-start-position
 This attribute becomes relevant if the non-fitted dimension is shorter or longer than the stage. In that case the first or the last border (e.g. for width fitting top or the bottom border) will touch the first or last border of the stage (i.e. the top or bottom border of the stage).
-- Possible values
+
+Possible values:
+
   - "top": align top border of frame with top border of stage (also if frame height is smaller than stage height); applies to width fitting
   - "bottom": align bottom borders (analogous to above)
   - "center": center vertically (for frame heights smaller or larger than stage heights)
