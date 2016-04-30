@@ -15,6 +15,7 @@ Here you can define a name for the frame so layerjs can identify frames.
 
 ## data-wl-fit-to
 Because the dimensions of the frame doesn't always match the dimensions of the frame, we can specify which fitting strategy it used to adapt the frame to his stage. It's default value is "width".
+
 - Scale
 - Elastic
 - Responsive
