@@ -1,8 +1,9 @@
 # Layouts
-How the layer renders and navigates to it's different frames is specified by the data-wl-layout-type attribute on the layer. At the moment, layerjs contains 2 different layouts that you can choose from.
+
+Layouts determine how frames are shown and which transitions are possible. Layouts are specific to layers, so different layers in a stage can have different layouts. The layout can be choose by adding the attribute `data-wl-layout-type=…` to the layer `<div>`. Currently 2 layouts are implemented.
 
 ## Slide
-In the slide mode, only 1 frame at a time will be visible in the layer. When the layer does a transition to a different frame, this frame will "slide" in to stage from a specific direction. The exiting frame will "slide" out of the scope in the same direction the new frame is sliding in. This is the default layout in layerjs.
+In the slide layout, only 1 frame at a time will be visible in the layer. When the layer does a transition to a different frame, this frame will "slide" in to stage from a specific direction. The exiting frame will "slide" out of the scope in the same direction the new frame is sliding in. This is the default layout in layerjs.
 
 ```
 <div data-wl-type="stage">
@@ -14,7 +15,7 @@ In the slide mode, only 1 frame at a time will be visible in the layer. When the
 ```
 
 ## Canvas
-In the canvas mode, all frames are visible in the layer. When the layer transitions to an other layer, all frames will move in the same direction as the target frame. It will look like the complete layer is moved just to bring a specific frame into the stage.
+In the canvas layout, all frames are visible in the layer, although some frames are not (or not fully) within the visible area. Frames are absolutely positioned on the layer, including rotations an zooms. When the layer transitions to another frame, the layer including all frames will move, rotation and/or zoom accordingly to fit the frame into the stage.
 
 ```
 <div id="root" data-wl-type="stage">
