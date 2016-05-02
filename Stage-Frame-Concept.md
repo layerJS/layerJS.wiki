@@ -6,8 +6,24 @@ A stage in layerJS represent a viewport, a rectangular area within which things 
 
 In the most simple case, if the stage and the frame have the same aspect ratio, fitting means that frame’s top left corner will be at the stage’s top-left corner and frame’s top right corner will be at the stage’s top-right corner and so on for the other 2 corners. If the aspect ratios are different, the fitting depends on the `fit-to`property of the frame. Details can be found in the [Frames](Frames) page. 
 
+![Stage-Frame-Layers](img/layers_white_wiki.jpg)
+![layers_white_wiki.jpg](https://bitbucket.org/repo/5r8bk6/images/1698862150-layers_white_wiki.jpg)
+
 # Stage-Layer-Frame concept #
 
 While the Stage-Frame concept as explained above would be in principle sufficient to allow all kind of transitions, introducing a Layer as organizational level has a number of advantages. First, by creating several layers in a stage, frames (in the top layer) can float on top of other frames (in the lower layer).
 
 Second, transitions in one layer are independent of the other layer. Also, each layer can have a different [Layouts](Layouts) assigned allowing a different placement of frames and different transitions types. 
+
+Stages, Layers and Frames are defined `<div>`s in your HTML code. 
+```
+<div data-wl-type="stage">
+    <div data-wl-type="layer" data-wl-defaultFrame="main" >
+        <div data-wl-type="frame" data-wl-name="main" data-wl-fitTo="width" data-wl-startPostion="top" width="1440">
+            … your HTML content …
+        </div>
+        … next frame … 
+    </div>
+    … next layer … 
+</div>
+```
