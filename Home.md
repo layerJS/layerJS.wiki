@@ -59,6 +59,10 @@ npm run build
 ```
 which automatically runs all unit tests via `npm test`. The result can be found in the `./dist` directory.
 
+## Issues, bug reports and feature requests ##
+
+If you experience any issues or bugs using layerJS or you would like to request features, please let us now through bitbucket [issue tracking](https://bitbucket.org/layerjs/layerjs/issues?status=new&status=open). This issue tracker is open to everyone so we encourage discussion on all issues.
+
 ## How to contribute ##
 
 layerJS is in alpha currently so things still change. It's best to get in contact with us at [developers@layerjs.org](mailto:developers@layerjs.org) and discuss your ideas.
