@@ -1,12 +1,14 @@
 # Frames
 
-Frames are the principal containers of web content in layerJS. 
+Frames are the principal containers of web content in layerJS. They are `<div>`s with custom data attributes which control their behavior.
 ```
 <div data-wl-type="frame" data-wl-name="frame1" data-wl-fit-to="width" data-wl-start-position="top"
 data-wl-neighbors.b="frame2">
     Lorem ipsum dolor sit amet, consectetur adipiscing elit. Praesent eget est sed odio facilisis dapibus at ut nisl. Quisque purus mi, laoreet nec orci in, finibus finibus metus. Maecenas vel pretium dolor.
   </div>
 ```
+
+# Custom data attributes #
 
 ## data-wl-type
 This property defines the role of the div within layerjs. To create a frame you must specify the type as "frame".
