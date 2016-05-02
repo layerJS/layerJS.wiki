@@ -13,8 +13,8 @@ layerJS supports directional touch and touchpad gestures to trigger transitions.
 In the simplest case layerJS will fit a frame which exists on a layer into a single stage
 ```
 <div data-wl-type="stage">
-    <div data-wl-type="layer" data-wl-defaultFrame="main" >
-        <div data-wl-type="frame" data-wl-name="main" data-wl-fitTo="width" data-wl-startPostion="top" width="1440">
+    <div data-wl-type="layer" data-wl-default-frame="main" >
+        <div data-wl-type="frame" data-wl-name="main" data-wl-fit-to="width" data-wl-startPostion="top" width="1440">
             … your HTML code …
         </div>
     </div>
@@ -27,11 +27,11 @@ In the above example layerJS wouldn't support any transitions between frames unt
 
 ```
 <div data-wl-type="stage">
-    <div id="layer1" data-wl-type="layer" data-wl-defaultFrame="main" >
-        <div data-wl-type="frame" data-wl-name="main" data-wl-fitTo="width" data-wl-startPostion="top" width="1440">
+    <div id="layer1" data-wl-type="layer" data-wl-default-frame="main" >
+        <div data-wl-type="frame" data-wl-name="main" data-wl-fit-to="width" data-wl-start-postion="top" width="1440">
             … your HTML code for frame 'main'…
         </div>
-        <div data-wl-type="frame" data-wl-name="second" data-wl-fitTo="width" data-wl-startPostion="top" width="1440">
+        <div data-wl-type="frame" data-wl-name="second" data-wl-fit-to="width" data-wl-start-postion="top" width="1440">
             … your HTML code for frame 'second'…
         </div>
     </div>
