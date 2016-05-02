@@ -10,6 +10,13 @@ layerJS supports directional touch and touchpad gestures to trigger transitions.
 
 ## Quickstart ##
 
+Download layerJS. Extract the zip file. In your HTML link the layerjs.js and the layerjs.css.
+
+```
+<link rel="stylesheet" type="text/css" href=“/path/to/layerjs.css">
+<script src=“/path/to/layerjs.js"></script>
+```
+
 In the simplest case layerJS will fit a frame which exists on a layer into a single stage
 ```
 <div data-wl-type="stage">
