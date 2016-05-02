@@ -67,6 +67,7 @@ Name: Thomas Handorf
 Title: Product Owner
 Address: Luisenstr. 53
 10117 Berlin
+Germany
 
 Date & Signuature: ________________________
 ```
