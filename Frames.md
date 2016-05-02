@@ -1,5 +1,6 @@
 # Frames
 
+Frames are the principal containers of web content in layerJS. 
 ```
 <div data-wl-type="frame" data-wl-name="frame1" data-wl-fit-to="width" data-wl-start-position="top"
 data-wl-neighbors.b="frame2">
