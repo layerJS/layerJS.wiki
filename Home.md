@@ -16,7 +16,7 @@ layerJS supports directional touch and touchpad gestures to trigger transitions.
 - [Layouts](Layouts)
 - [Gestures & Scrolling](Gestures_Scrolling)
 
-## Quickstart ##
+## Quickstart
 
 Download [layerJS](https://bitbucket.org/layerjs/layerjs/downloads). Extract the zip file. In your HTML link the layerjs.js and the layerjs.css.
 
