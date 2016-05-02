@@ -10,4 +10,4 @@ In the most simple case, if the stage and the frame have the same aspect ratio, 
 
 While the Stage-Frame concept as explained above would be in principle sufficient to allow all kind of transitions, introducing a Layer as organizational level has a number of advantages. First, by creating several layers in a stage, frames (in the top layer) can float on top of other frames (in the lower layer).
 
-Second, transitions in one layer are independent of the other layer. Also, each layer can have a different [Layout](Layouts) assigned allowing a different placement of frames and different transitions types. 
+Second, transitions in one layer are independent of the other layer. Also, each layer can have a different [Layouts](Layouts) assigned allowing a different placement of frames and different transitions types. 
