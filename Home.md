@@ -10,7 +10,7 @@ layerJS supports directional touch and touchpad gestures to trigger transitions.
 
 ## Documentation ##
 
-- [Quickstart](#markdown-header-Quickstart)
+- [Quickstart](#markdown-header-quickstart)
 - [The Stage-Frame concept](Stage-Frame-Concept)
 - [Frames](Frames)
 - [Layouts](Layouts)
