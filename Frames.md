@@ -14,7 +14,7 @@ data-wl-neighbors.b="frame2">
 This property defines the role of the div within layerjs. To create a frame you must specify the type as "frame".
 
 ## data-wl-name
-Here you can define a name for the frame so layerjs can identify frames. This name can be used to trigger transitions to a specific name as well as defining the default frame of a layer through the layer’s ´data-wl-default-frame` attribute.
+Here you can define a name for the frame so layerjs can identify frames. This name can be used to trigger transitions to a specific name as well as defining the default frame of a layer through the layer’s `data-el-default-frame` attribute.
 
 ## data-wl-fit-to
 Because the dimensions of the frame doesn't always match the dimensions of the frame, we can specify which fitting strategy it used to adapt the frame to his stage. It's default value is "width".
