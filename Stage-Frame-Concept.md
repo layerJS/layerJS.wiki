@@ -8,6 +8,8 @@ In the most simple case, if the stage and the frame have the same aspect ratio, 
 
 ![Stage-Frame-Layers] (img/layers_white_wiki.jpg)
 
+Above picture shows a menu frame on top of a content frame (main frame) fit into the root stage (the browser window. Within the content frame is a nested stage that contains 3 frames between which the user can swipe vertically. [This video](https://youtu.be/fqbivbflDXs) shows the example in action. 
+
 # Stage-Layer-Frame concept #
 
 While the Stage-Frame concept as explained above would be in principle sufficient to allow all kind of transitions, introducing a Layer as organizational level has a number of advantages. First, by creating several layers in a stage, frames (in the top layer) can float on top of other frames (in the lower layer).
