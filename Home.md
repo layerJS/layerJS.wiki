@@ -27,9 +27,9 @@ Download [layerJS](https://bitbucket.org/layerjs/layerjs/downloads). Extract the
 
 In the simplest case layerJS will fit a frame which exists on a layer into a single stage
 ```
-<div data-wl-type="stage">
-    <div data-wl-type="layer" data-wl-default-frame="main" >
-        <div data-wl-type="frame" data-wl-name="main" data-wl-fit-to="width" data-wl-startPostion="top" width="1440">
+<div data-lj-type="stage">
+    <div data-lj-type="layer" data-lj-default-frame="main" >
+        <div data-lj-type="frame" data-lj-name="main" data-lj-fit-to="width" data-lj-startPostion="top" width="1440">
             … your HTML code …
         </div>
     </div>
@@ -41,12 +41,12 @@ The above example will fit the fixed-width frame 'main' into the stage (whose si
 In the above example layerJS wouldn't support any transitions between frames until there is another frame available in the same layer:
 
 ```
-<div data-wl-type="stage">
-    <div id="layer1" data-wl-type="layer" data-wl-default-frame="main" >
-        <div data-wl-type="frame" data-wl-name="main" data-wl-fit-to="width" data-wl-start-postion="top" width="1440">
+<div data-lj-type="stage">
+    <div id="layer1" data-lj-type="layer" data-lj-default-frame="main" >
+        <div data-lj-type="frame" data-lj-name="main" data-lj-fit-to="width" data-lj-start-postion="top" width="1440">
             … your HTML code for frame 'main'…
         </div>
-        <div data-wl-type="frame" data-wl-name="second" data-wl-fit-to="width" data-wl-start-postion="top" width="1440">
+        <div data-lj-type="frame" data-lj-name="second" data-lj-fit-to="width" data-lj-start-postion="top" width="1440">
             … your HTML code for frame 'second'…
         </div>
     </div>
