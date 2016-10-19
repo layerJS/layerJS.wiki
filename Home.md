@@ -1,6 +1,6 @@
 # Introduction #
 
-layerJS is an open source Javascript UI/UX library allowing intuitive, visually intense, mobile app-like experiences for web apps and websites. 
+layerJS is an open source Javascript UI/UX library allowing intuitive, visually intense, mobile app-like experiences for web apps and websites.
 
 We believe that any kind of interactive web content can be created by placing media elements on moving layers. Unlike existing UI frameworks layerJS does not provide various UI elements (use your favorite lib for that) but focusses on how larger blocks are put together to form websites and apps.
 
@@ -15,6 +15,10 @@ layerJS supports directional touch and touchpad gestures to trigger transitions.
 - [Frames](Frames)
 - [Layouts](Layouts)
 - [Gestures & Scrolling](Gestures_Scrolling)
+- [State](State)
+- Router
+  - [StaticRouter](StaticRouter)
+  - [HashRouter](HashRouter)
 
 ## Quickstart
 
