@@ -1,6 +1,6 @@
 # State
 
-LayerJs keeps track of the state of the HTML document. This is done by the state object whith is implemented as a singleton. The state is kept as an array of strings. Each string has a specific format to uniquely identify each active frame in the document.
+LayerJs keeps track of the state of the HTML document. This is done by the state object whith is implemented as a singleton. The state is kept as an array of strings. Each string has a specific format to uniquely identify each frame in the document.
 
 
 ## State representation
@@ -52,6 +52,16 @@ If the stages and/or layers do not have a lj-name specified, a unique name will 
 </div>
 ```
 
+### Exporting the state
+The State object can return the current state of the document. There are 2 methods that can be used for this.
+
+`state.exportStateAsArray()`
+
+This will an array of strings that will contain the paths of all active frames in the document.
+
+`state.exportStructureAsArray()`
+
+This will an array of strings that will contain the paths off all the frames (active and non-active) in the document.
 
 ## Applying a state
 You can use the state object to apply a specific state. Doing this will change which frames are active.

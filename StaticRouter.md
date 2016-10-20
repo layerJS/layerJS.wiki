@@ -1,6 +1,6 @@
 # Static Router
 
-LayerJs contains a bunch of routers. The StaticRouter is one of them. With the staticRouter you can define static routes in your webpage. A route is constructed using an url and an array of states.
+LayerJs contains a bunch of routers. The StaticRouter is one of them. With the staticRouter you can define static routes in your webpage. A route is constructed using an url and an array of frame paths (see [State representation](State)).
 
  When the StaticRouter is passed in an url, it will look if it has a route defined for this url. If it can find a route, it will apply that state to the webpage using the [state object](State). If it doesn't have a route defined, the router module will go to the next defined router.
 
