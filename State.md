@@ -55,11 +55,11 @@ If the stages and/or layers do not have a lj-name specified, a unique name will 
 ### Exporting the state
 The State object can return the current state of the document. There are 2 methods that can be used for this.
 
-`state.exportStateAsArray()`
+`state.exportState()`
 
 This will an array of strings that will contain the paths of all active frames in the document.
 
-`state.exportStructureAsArray()`
+`state.exportStructure()`
 
 This will an array of strings that will contain the paths off all the frames (active and non-active) in the document.
 
