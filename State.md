@@ -64,7 +64,7 @@ This will return an array of strings that will contain the paths of all active f
 This will return an array of strings that will contain the paths off all the frames (active and non-active) in the document.
 
 ## Applying a state
-You can use the state object to apply a specific state. Doing this will change which frames are active. 
+You can use the state object to apply a specific state. Doing this will change which frames are active.
 
 #### TransitionTo
 The state has a transitionTo method that can be used to transition to a specific state. This method accepts an array of strings (see State representation) and an (optional) object that will contain transition options.
@@ -87,6 +87,8 @@ Calling `state.transitionTo(["stage1.layer1.frame2"])` will make "layer1" of sta
 Calling `state.transitionTo(["layer1.frame2"])` will make all layers called "layer1" transition to "frame2" if that frame is available.
 
 Calling `state.transitionTo(["frame2"])` will make all layers all transition to "frame2" if that frame is available.
+
+Note that a partial state can be provided. In the examples above, `state.transitionTo(["frame2"])` will make frame2 active in its layer. If other layers existed, their active frames would remain unchanged.
 
 #### showState
 The state has a showState method that can be used to show a specific state without a transition. This method accepts an array of strings (see State representation).
