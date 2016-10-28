@@ -2,7 +2,9 @@
 
 The HashRouter will handle all url's that contain a hash (#). This hash will contain the [state](State) that needs to be applied on the webpage.
 
-For example `http://localhost/index.html#stage1.layer1.frame2` will make "layer1" in "stage1" transition to "frame2" if this frame in available.
+Calling `http://localhost/index.html#frame2` will  transition to "frame2" in all layers that contain a frame "frame2". If you keep your frame names unique (which you should) only one transition would happen.
+
+You can be more specific though: For example `http://localhost/index.html#stage1.layer1.frame2` will make "layer1" in "stage1" transition to "frame2" if this frame in available.
 
 ```
 <div data-lj-type="stage" data-lj-name="stage1">
@@ -20,5 +22,3 @@ For example `http://localhost/index.html#stage1.layer1.frame2` will make "layer1
 If you want to pass in multiple state paths, this is possible by delimiting them with a `;` character. For example `http://localhost/index.html#stage1.layer1.frame2;stage1.layer2.frame2`.
 
 Calling `http://localhost/index.html#layer1.frame2` will make all layers called "layer1" transition to "frame2" if that frame is available.
-
-Calling `http://localhost/index.html#frame2` will make all layers all transition to "frame2" if that frame is available.

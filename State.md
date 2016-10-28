@@ -1,6 +1,6 @@
 # State
 
-LayerJs keeps track of the state of the HTML document. This is done by the state object whith is implemented as a singleton. The state is kept as an array of strings. Each string has a specific format to uniquely identify each frame in the document.
+LayerJs keeps track of the layerJS state of the HTML document. The state describes which frame is active in which layer (and stage).  This is done by the state object which is implemented as a singleton. The state is kept as an array of strings. Each string has a specific format to uniquely identify each active frame in the document.
 
 
 ## State representation
@@ -35,7 +35,7 @@ This format also allows nested frames like `stage1.layer1.frame1.stage2.layer2.f
 </div>
 ```
 
-If the stages and/or layers do not have a lj-name specified, a unique name will be generated based on the type and child nnumber of this type. For example `stage1.layer[1].frame1` where layer[1] will be the second layer in a stage called "stage1".
+If the stages and/or layers do not have a lj-name specified, a unique name will be generated based on the type and child number of this type. For example `stage1.layer[1].frame1` where layer[1] will be the second layer in a stage called "stage1".
 
 ```
 <div data-lj-type="stage" data-lj-name="stage1">
@@ -57,14 +57,14 @@ The State object can return the current state of the document. There are 2 metho
 
 `state.exportState()`
 
-This will an array of strings that will contain the paths of all active frames in the document.
+This will return an array of strings that will contain the paths of all active frames in the document.
 
 `state.exportStructure()`
 
-This will an array of strings that will contain the paths off all the frames (active and non-active) in the document.
+This will return an array of strings that will contain the paths off all the frames (active and non-active) in the document.
 
 ## Applying a state
-You can use the state object to apply a specific state. Doing this will change which frames are active.
+You can use the state object to apply a specific state. Doing this will change which frames are active. 
 
 #### TransitionTo
 The state has a transitionTo method that can be used to transition to a specific state. This method accepts an array of strings (see State representation) and an (optional) object that will contain transition options.
