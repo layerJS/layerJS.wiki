@@ -75,7 +75,6 @@ Navigate to the layerJS folder:
 ```
 cd layerjs
 ```
-
 Enter the command:
 ```
 npm install
