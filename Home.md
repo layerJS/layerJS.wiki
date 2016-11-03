@@ -70,7 +70,7 @@ In the last part the library is actually initialized using `layerJS.init()`.
 
 ## How to build ##
 
-Please note: building layerJS is not required to us it. Simply use our CDN versions or download the zip from the [Download](https://bitbucket.org/layerjs/layerjs/downloads) section
+Please note: building layerJS is not required to use it. Simply use our CDN versions or download the zip from the [Download](https://bitbucket.org/layerjs/layerjs/downloads) section
 
 Building layerjs requires nodejs and npm. Necessary node packages can be installed by following these simple instructions:
 
