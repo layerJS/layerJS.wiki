@@ -15,55 +15,63 @@ layerJS supports directional touch and touchpad gestures to trigger transitions.
 - [Frames](Frames)
 - [Layouts](Layouts)
 - [Gestures & Scrolling](Gestures_Scrolling)
+- [State](State)
+- Router
+  - [StaticRouter](StaticRouter)
+  - [HashRouter](HashRouter)
 
 ## Quickstart
 
-Download [layerJS](https://bitbucket.org/layerjs/layerjs/downloads). Extract the zip file. In your HTML, link the layerjs.js and the layerjs.css.
+layerJS can be included into your site from our CDN. Simply include the following tags into the head of your HTML document.
+```
+<script src="http://cdn.layerjs.org/libs/layerjs/layerjs-0.3.0.js"></script>
+<link href="http://cdn.layerjs.org/libs/layerjs/layerjs-0.3.0.css" type="text/css" rel="stylesheet" />
+```
+If you would like to use the libraries locally, you can download the pre-build archives in the
+[Download](https://bitbucket.org/layerjs/layerjs/downloads) section. Extract the zip file. In your HTML, link the layerjs.js and the layerjs.css.
 
+In layerJS you will define stages, layers in frame simply by adding HTML-attributes to `<div>`s. Here is an example structure:
 ```
-<link rel="stylesheet" type="text/css" href="/path/to/layerjs.css">
-<script src="/path/to/layerjs.js"></script>
-```
-
-In the simplest case layerJS will fit a frame which exists on a layer into a single stage
-```
-<div data-wl-type="stage">
-    <div data-wl-type="layer" data-wl-default-frame="main" >
-        <div data-wl-type="frame" data-wl-name="main" data-wl-fit-to="width" data-wl-startPostion="top" width="1440">
+<div data-lj-type="stage">
+    <div data-lj-type="layer" data-lj-default-frame="main" >
+        <div data-lj-type="frame" >
             … your HTML code …
         </div>
     </div>
 </div>
 ```
-
-The above example will fit the fixed-width frame 'main' into the stage (whose site can be set by regular CSS) by scaling it such that the frame's width fits the stage's width. There are many other fitting types available.
-
-In the above example layerJS wouldn't support any transitions between frames until there is another frame available in the same layer:
-
+The following example HMTL document will create a slider that can be controlled by two links at the bottom:
 ```
-<div data-wl-type="stage">
-    <div id="layer1" data-wl-type="layer" data-wl-default-frame="main" >
-        <div data-wl-type="frame" data-wl-name="main" data-wl-fit-to="width" data-wl-start-postion="top" width="1440">
-            … your HTML code for frame 'main'…
-        </div>
-        <div data-wl-type="frame" data-wl-name="second" data-wl-fit-to="width" data-wl-start-postion="top" width="1440">
-            … your HTML code for frame 'second'…
-        </div>
+<html>
+<head>
+  <script src="http://cdn.layerjs.org/libs/layerjs/layerjs-0.3.0.js"></script>
+  <link href="http://cdn.layerjs.org/libs/layerjs/layerjs-0.3.0.css" type="text/css" rel="stylesheet" />
+</head>
+<body>
+  <div lj-type="stage" style="width:100%;height:500px">
+    <div lj-type="layer" lj-default-frame="frame1">
+      <div lj-type="frame" lj-name="frame1">
+        ... content of frame 1 ...
+      </div>
+      <div lj-type="frame" lj-name="frame2">
+        ... content of frame 2 ...
+      </div>
     </div>
-</div>
+  </div>
+  <a href="#frame1">Frame 1</a>
+  <a href="#frame2">Frame 2</a>
+  <script>
+    layerJS.init();
+  </script>
+</body>
+</html>
 ```
-
-layerJS can now be used to trigger transitions between the two frames. Place this initialization script to the end of your html (right before the closing body tag).
-```
-<script>
-  WL.init();
-  WL.select('#layer1').transitionTo('second',{type: 'left'});
-</script>
-```
-
-above code example will trigger a 'swipe left' transition between the two frames.
+The example first includes the library from our CDN, then a structure of two frames inside a single stage with `width:100%`and `height:500px` is defined. This becomes the slider. Below that to links are included that link to `#frame1` and `#frame2` which will trigger transitions to frame1 and frame2, respectively.
+In the last part the library is actually initialized using `layerJS.init()`.
 
 ## How to build ##
+
+Pleae note: building layerJS is not required to us it. Simply use our CDN versions or download the zip from the [Download](https://bitbucket.org/layerjs/layerjs/downloads) section
 
 Building layerjs requires nodejs and npm. Necessary node packages can be installed by following these simple instructions:
 
@@ -94,13 +102,19 @@ npm run build
 ```
 which automatically runs all unit tests via `npm test`. The result can be found in the `./dist` directory.
 
+Run
+```
+npm run buildexamples
+```
+to create the examples in the `./examples` directory.
+
 ## Issues, bug reports and feature requests ##
 
 If you experience any issues or bugs using layerJS or you would like to request features, please let us now through bitbucket [issue tracking](https://bitbucket.org/layerjs/layerjs/issues?status=new&status=open). This issue tracker is open to everyone so we encourage discussion on all issues.
 
 ## How to contribute ##
 
-Contributions to layerJS are more than welcome. Get in touch with us at [developers@layerjs.org](mailto:developers@layerjs.org) and discuss your ideas. You can also fork the repository and start bulding.
+Contributions to layerJS are more than welcome. Get in touch with us at [developers@layerjs.org](mailto:developers@layerjs.org) and discuss your ideas. You can also fork the repository and start building.
 
 layerJS uses a contribution agreement to be able to republish code under future licenses if necessary:
 [layerJS contribution agreement](https://bitbucket.org/layerjs/layerjs/wiki/Contribution.md)
