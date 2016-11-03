@@ -1,6 +1,6 @@
 # Router
 
-The router mdoules will be responsible for the navigation in the LayerJS framework. This module will make sure that the correct sub-routers are called. The router will make the correct frames transition to their new state. The router will also parse the url for transition parameters.
+The router module will be responsible for the navigation in the LayerJS framework. This module will make sure that the correct sub-routers are called. The router will make the correct frames transition to their new [state](State). The router will also parse the url for transition parameters.
 
 ## Links
 
@@ -15,9 +15,9 @@ When the clicked link contains a  hash (#), the hash part will be parsed. The ha
 ### Transition parameters
 A link can also contain parameters to configure the transition. The name that is used for these parameters can be customize in the default.js. This will expose an object called 'transitionParameters' that will have 2 properties duration and type. The value for these properties will be used to identify the transition parameters in a link.
 
-By default an url parameter with a name of 't' will map to the duration of a transition. For example 'http://localhost/index.html?t=10ms', will set  the duration of the transition to 10 miliseconds.
+By default an url parameter with a name of 't' will map to the duration of a transition. For example `/path?t=10ms`, will set  the duration of the transition to 10 milliseconds.
 
-By default an url parameter with a name of 'p' will map to the type of a transition. For example 'http://localhost/index.html?p=left', will do a left transition.
+By default an url parameter with a name of 'p' will map to the type of a transition. For example `/path?p=left`, will do a left transition.
 
 These parameters can be combined with each other and with other non-layerJS url parameters.
 
@@ -27,7 +27,7 @@ The router module offers a method that can be used to define your own static rou
 `layerJS.router.addStaticRoute(url, state, modify) `
 
 - url: url of the route
-- state: a [state](State) (array of strings) to link to the passed in url
+- state: a [state](State) (array of strings) to transition to
 - modify: when true, existing route will be overwritten with this new route
 
 ## Back and Forward button

@@ -16,8 +16,7 @@ layerJS supports directional touch and touchpad gestures to trigger transitions.
 - [Layouts](Layouts)
 - [Gestures & Scrolling](Gestures_Scrolling)
 - [State](State)
-- Router
-  - [StaticRouter](StaticRouter)
+- [Router](Router)
   - [HashRouter](HashRouter)
 
 ## Quickstart
