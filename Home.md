@@ -1,6 +1,6 @@
 # Introduction #
 
-layerJS is an open source Javascript UI/UX library allowing intuitive, visually intense, mobile app-like experiences for web apps and websites. 
+layerJS is an open source Javascript UI/UX library allowing intuitive, visually intense, mobile app-like experiences for web apps and websites.
 
 We believe that any kind of interactive web content can be created by placing media elements on moving layers. Unlike existing UI frameworks layerJS does not provide various UI elements (use your favorite lib for that) but focusses on how larger blocks are put together to form websites and apps.
 
@@ -76,7 +76,7 @@ hg clone https://bitbucket.org/layerjs/layerjs
 ```
 you can also use other programs like Sourcetree to clone the directory.
 
-Navigate to the layerJS folder: 
+Navigate to the layerJS folder:
 ```
 cd layerjs
 ```
@@ -86,7 +86,7 @@ npm install
 ```
 and press Enter.
 
-At the end of the installation, in order to start The build process, 
+At the end of the installation, in order to start The build process,
 
 enter the command:
 ```
@@ -100,8 +100,9 @@ If you experience any issues or bugs using layerJS or you would like to request 
 
 ## How to contribute ##
 
-layerJS is in alpha currently so things still change. It's best to get in contact with us at [developers@layerjs.org](mailto:developers@layerjs.org) and discuss your ideas.
+Contributions to layerJS are more than welcome. Get in touch with us at [developers@layerjs.org](mailto:developers@layerjs.org) and discuss your ideas. You can also fork the repository and start bulding.
 
-Of course it is possible to fork the repo and submit pull requests.
+layerJS uses a contribution agreement to be able to republish code under future licenses if necessary:
+[layerJS contribution agreement](https://bitbucket.org/layerjs/layerjs/wiki/Contribution.md)
 
-In order to have your code included into the layerJS framework you need to sign our [Harmony Code Contribution agreement](Contribution.md) which allows us to additionally license layerJS under other license terms in future. [Learn more about Harmony agreements.](harmonyagreements.org)
+[Learn more about Harmony agreements.](harmonyagreements.org)
