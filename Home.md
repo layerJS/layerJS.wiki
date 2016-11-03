@@ -70,13 +70,11 @@ In the last part the library is actually initialized using `layerJS.init()`.
 
 ## How to build ##
 
-Pleae note: building layerJS is not required to us it. Simply use our CDN versions or download the zip from the [Download](https://bitbucket.org/layerjs/layerjs/downloads) section
+Please note: building layerJS is not required to us it. Simply use our CDN versions or download the zip from the [Download](https://bitbucket.org/layerjs/layerjs/downloads) section
 
 Building layerjs requires nodejs and npm. Necessary node packages can be installed by following these simple instructions:
 
-Open a console/command line (for example: command prompt (CMD) or Terminal).
-
-Install mercurial (if you haven't already) and clone the repository with the following command:
+Open a console/command line (for example: command prompt (CMD) or Terminal). Install mercurial (if you haven't already) and clone the repository with the following command:
 
 ```
 hg clone https://bitbucket.org/layerjs/layerjs
