@@ -18,7 +18,7 @@ This list show all the attributes that can be used in layerjs and to which views
 </tr>
 <tr>
 <td colspan="4">
-This property defines the role of the element within layerjs. Possible values are: stage, layer, frame
+This property defines the role of the element within layerjs. Possible values are: stage, layer, frame.
 </td>
 </tr>
 <tr>
@@ -173,7 +173,7 @@ When the frame is to big for it's stage, you can define a start (scroll) positio
 </tr>
 <tr>
 <td colspan="4">
-Contains the frame name of the neighor at the right direction.
+Contains the frame name of the neighbor at the right direction.
 </td>
 </tr>
 <tr>
@@ -184,7 +184,7 @@ Contains the frame name of the neighor at the right direction.
 </tr>
 <tr>
 <td colspan="4">
-Contains the frame name of the neighor at the left direction.</td>
+Contains the frame name of the neighbor at the left direction.</td>
 </tr>
 <tr>
 <td>lj-neighbors.t</td>
@@ -194,7 +194,7 @@ Contains the frame name of the neighor at the left direction.</td>
 </tr>
 <tr>
 <td colspan="4">
-Contains the frame name of the neighor at the down direction.
+Contains the frame name of the neighbor at the down direction.
 </td>
 </tr>
 <tr>
@@ -205,7 +205,7 @@ Contains the frame name of the neighor at the down direction.
 </tr>
 <tr>
 <td colspan="4">
-Contains the frame name of the neighor at the up direction.
+Contains the frame name of the neighbor at the up direction.
 </td>
 </tr>
 <tr>
