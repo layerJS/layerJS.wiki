@@ -18,6 +18,7 @@ layerJS supports directional touch and touchpad gestures to trigger transitions.
 - [State](State)
 - [Router](Router)
   - [HashRouter](HashRouter)
+- [Attributes](Attributes)
 
 ## Quickstart
 
@@ -70,7 +71,7 @@ In the last part the library is actually initialized using `layerJS.init()`.
 
 ## How to build ##
 
-Please note: building layerJS is not required to use it. Simply use our CDN versions or download the zip from the [releases](https://github.com/layerJS/layerJS/releases) section 
+Please note: building layerJS is not required to use it. Simply use our CDN versions or download the zip from the [releases](https://github.com/layerJS/layerJS/releases) section
 
 Building layerjs requires nodejs and npm. Necessary node packages can be installed by following these simple instructions:
 
