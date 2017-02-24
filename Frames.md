@@ -25,7 +25,7 @@ Because the dimensions of the frame doesn't always match the dimensions of the f
 - Fixed
 
 ### Scale
-The frame is scaled such that the frame width fits the stage width, for "width" or the frame height fits the stage height for "height". The other frame dimension is scaled accordingly and hence can be smaller or larger than the corresponding dimension of the stage. if longer, this leads to a scrollable frame in that direction.
+The frame is scaled such that the frame width fits the stage width, for "width" or the frame height fits the stage height for "height". The other frame dimension is scaled accordingly and hence can be smaller or larger than the corresponding dimension of the stage. If longer, this leads to a scrollable frame in that direction.
 
 ```
 <div data-lj-type="frame" data-lj-name="frame1" data-lj-fit-to="width"/>
