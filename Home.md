@@ -24,8 +24,8 @@ layerJS supports directional touch and touchpad gestures to trigger transitions.
 
 layerJS can be included into your site from our CDN. Simply include the following tags into the head of your HTML document.
 ```
-<script src="http://cdn.layerjs.org/libs/layerjs/layerjs-0.3.0.js"></script>
-<link href="http://cdn.layerjs.org/libs/layerjs/layerjs-0.3.0.css" type="text/css" rel="stylesheet" />
+<script src="http://cdn.layerjs.org/libs/layerjs/layerjs-0.4.1.js"></script>
+<link href="http://cdn.layerjs.org/libs/layerjs/layerjs-0.4.1.css" type="text/css" rel="stylesheet" />
 ```
 If you would like to use the libraries locally, you can download the pre-build archives in the
 [releases](https://github.com/layerJS/layerJS/releases) section. Extract the zip file. In your HTML, link the layerjs.js and the layerjs.css.
@@ -44,8 +44,8 @@ The following example HTML document will create a slider that can be controlled 
 ```
 <html>
 <head>
-  <script src="http://cdn.layerjs.org/libs/layerjs/layerjs-0.3.0.js"></script>
-  <link href="http://cdn.layerjs.org/libs/layerjs/layerjs-0.3.0.css" type="text/css" rel="stylesheet" />
+  <script src="http://cdn.layerjs.org/libs/layerjs/layerjs-0.4.1.js"></script>
+  <link href="http://cdn.layerjs.org/libs/layerjs/layerjs-0.4.1.css" type="text/css" rel="stylesheet" />
 </head>
 <body>
   <div lj-type="stage" style="width:100%;height:500px">
