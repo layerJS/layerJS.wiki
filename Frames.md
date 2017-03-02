@@ -87,7 +87,7 @@ Possible values:
 ```
 
 ## data-lj-neighbors
-When you scroll or swipe in a frame and you hit the border of that frame, the layer can transition to an other frame. These frames are called neighbors. A frame can have 4 neighbors and they are identified by their data-lj-name.
+When you scroll or swipe in a frame and you hit the border of that frame, the layer can transition to another frame. These frames are called neighbors. A frame can have 4 neighbors and they are identified by their data-lj-name.
 
   - neighbors.b = Up direction
   - neighbors.t = Down direction
