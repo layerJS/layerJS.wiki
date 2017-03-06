@@ -27,8 +27,7 @@ layerJS can be included into your site from our CDN. Simply include the followin
 <script src="http://cdn.layerjs.org/libs/layerjs/layerjs-0.4.1.js"></script>
 <link href="http://cdn.layerjs.org/libs/layerjs/layerjs-0.4.1.css" type="text/css" rel="stylesheet" />
 ```
-If you would like to use the libraries locally, you can download the pre-build archives in the
-[releases](https://github.com/layerJS/layerJS/releases) section. Extract the zip file. In your HTML, link the layerjs.js and the layerjs.css.
+If you would like to use the libraries locally, download them from the above urls and link them locally in your HTML.
 
 In layerJS you will define stages, layers in frame simply by adding HTML-attributes to `<div>`s. Here is an example structure:
 ```
