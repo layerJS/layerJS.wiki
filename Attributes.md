@@ -162,7 +162,7 @@ Elastic fitting frames have kind of margin areas which contain dispensable conte
 </tr>
 <tr>
 <td colspan="4">
-When the frame is to big for it's stage, you can define a start (scroll) positionfor the frame. Pos values are: top, bottom, center, left, right, x% (a precentage), x ( a fixed number).
+When the frame is too big for it's stage, you can define a start (scroll) position for the frame. Pos values are: top, bottom, center, left, right, x% (a precentage), x ( a fixed number).
 </td>
 </tr>
 <tr>
