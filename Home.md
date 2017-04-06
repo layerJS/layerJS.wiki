@@ -70,7 +70,7 @@ In the last part the library is actually initialized using `layerJS.init()`.
 
 ## How to build ##
 
-Please note: building layerJS is not required to use it. Simply use our [CDN versions](#quickstart) or download the zip from the [releases](https://github.com/layerJS/layerJS/releases) section
+Please note: building layerJS is not required to use it. Simply use our [CDN versions](#quickstart).
 
 Building layerjs requires nodejs and npm. Necessary node packages can be installed by following these simple instructions:
 
@@ -79,7 +79,7 @@ Open a console/command line (for example: command prompt (CMD) or Terminal). Ins
 ```
 hg clone https://bitbucket.org/layerjs/layerjs
 ```
-you can also use other programs like Sourcetree to clone the directory.
+you can also use other programs like Sourcetree to clone the directory. The latest development version may have issues. In this case download one of the [releases](https://github.com/layerJS/layerJS/releases).
 
 Navigate to the layerJS folder:
 ```
