@@ -91,7 +91,7 @@ npm install
 ```
 and press Enter.
 
-At the end of the installation, in order to start The build process,
+At the end of the installation, in order to start the build process,
 
 enter the command:
 ```
@@ -99,11 +99,7 @@ npm run build
 ```
 which automatically runs all unit tests via `npm test`. The result can be found in the `./dist` directory.
 
-Run
-```
-npm run buildexamples
-```
-to create the examples in the `./examples` directory.
+You can now explore the examples in the ./examples directory.
 
 ## Issues, bug reports and feature requests ##
 
