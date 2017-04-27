@@ -60,7 +60,7 @@ Specifies the width of a view.</td>
 </tr>
 <tr>
 <td colspan="4">
-Specifies the width of a view.</td>
+Specifies the height of a view.</td>
 </tr>
 <tr>
 <td>lj-x</td>
