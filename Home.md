@@ -29,7 +29,7 @@ layerJS can be included into your site from our CDN. Simply include the followin
 ```
 If you would like to use the libraries locally, download them from the above urls and link them locally in your HTML.
 
-In layerJS you will define stages, layers in frame simply by adding HTML-attributes to `<div>`s. Here is an example structure:
+In layerJS you will define stages, layers and frames simply by adding HTML-attributes to `<div>`s. Here is an example structure:
 ```
 <div data-lj-type="stage">
     <div data-lj-type="layer" data-lj-default-frame="main" >
