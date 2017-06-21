@@ -1,6 +1,6 @@
 # Layouts
 
-Layouts determine how frames are shown and which transitions are possible. Layouts are specific to layers, so different layers in a stage can have different layouts. The layout can be choose by adding the attribute `data-lj-layout-type=…` to the layer `<div>`. Currently 2 layouts are implemented.
+Layouts determine how frames are shown and which transitions are possible. Layouts are specific to layers, so different layers in a stage can have different layouts. The layout can be chosen by adding the attribute `data-lj-layout-type=…` to the layer `<div>`. Currently 2 layouts are implemented.
 
 ## Slide
 In the slide layout, only 1 frame at a time will be visible in the layer. When the layer does a transition to a different frame, this frame will "slide" in to stage from a specific direction. The exiting frame will "slide" out of the scope in the same direction the new frame is sliding in. This is the default layout in layerjs.
