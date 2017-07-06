@@ -111,7 +111,7 @@ Specifies how much the height of the frame should be scaled.</td>
 </tr>
 <tr>
 <td colspan="4">
-The dimensions of the frame doesn't always match the dimensions of it's stage. With this property we can specify which  fitting strategy to use. Possible values: width (default), height, elastic-width, elastic-height, reponsive-widht, responsive-height, fixed.</td>
+The dimensions of the frame doesn't always match the dimensions of it's stage. With this property we can specify which  fitting strategy to use. Possible values: width (default), height, elastic-width, elastic-height, responsive-width, responsive-height, fixed.</td>
 </tr>
 <tr>
 <td>lj-elastic-left</td>
