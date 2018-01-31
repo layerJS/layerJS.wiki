@@ -106,12 +106,14 @@ Specifies how much the height of the frame should be scaled.</td>
 <tr>
 <td>lj-fit-to</td>
 <td align="center"></td>
-<td align="center"></td>
+<td align="center">X</td>
 <td align="center">X</td>
 </tr>
 <tr>
 <td colspan="4">
-The dimensions of the frame doesn't always match the dimensions of it's stage. With this property we can specify which  fitting strategy to use. Possible values: width (default), height, elastic-width, elastic-height, responsive-width, responsive-height, fixed.</td>
+The dimensions of the frame doesn't always match the dimensions of it's stage. With this property we can specify which  fitting strategy to use. Possible values: width (default), height, elastic-width, elastic-height, responsive-width, responsive-height, fixed. <br/>
+When a frame doesn't have a fitting strategy defined, it will use the fitting strategy that is defined on the layer.
+</td>
 </tr>
 <tr>
 <td>lj-elastic-left</td>
@@ -261,6 +263,28 @@ This will contain the initial frame(name) that the layer should show.
 <tr>
 <td colspan="4">
 When true, layerjs will use the native scrolling of the browser. When false it will use a non native scrolling mechanisme.
+</td>
+</tr>
+<tr>
+<td>lj-auto-width</td>
+<td align="center">X</td>
+<td align="center"></td>
+<td align="center"></td>
+</tr>
+<tr>
+<td colspan="4">
+The width of the stage will be adapted to the width of the layer. This attributes contains the name of the layer whose width we need to adapt.
+</td>
+</tr>
+<tr>
+<td>lj-auto-height</td>
+<td align="center">X</td>
+<td align="center"></td>
+<td align="center"></td>
+</tr>
+<tr>
+<td colspan="4">
+The height of the stage will be adapted to the height of the layer. This attributes contains the name of the layer whose height we need to adapt.
 </td>
 </tr>
 </tbody>

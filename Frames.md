@@ -17,7 +17,8 @@ This property defines the role of the div within layerjs. To create a frame you 
 Here you can define a name for the frame so layerjs can identify frames. This name can be used to trigger transitions to a specific name as well as defining the default frame of a layer through the layer’s `data-lj-default-frame` attribute.
 
 ## data-lj-fit-to
-Because the dimensions of the frame doesn't always match the dimensions of the stage, we can specify which fitting strategy will be used to adapt the frame to it's stage. It's default value is "width".
+Because the dimensions of the frame doesn't always match the dimensions of the stage, we can specify which fitting strategy will be used to adapt the frame to it's stage. When a frame doesn't have a fitting strategy defined, it will use the fitting strategy of the layer. <br/>
+It's default value is "width".
 
 - Scale
 - Elastic
