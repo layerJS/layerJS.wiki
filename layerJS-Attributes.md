@@ -116,7 +116,8 @@ This specifies the frame(name) that the layer should show initially.
 </tr>
 <tr>
 <td colspan="4">
-When true, layerjs will use the native scrolling of the browser. When false it will use a non native scrolling mechanisme.
+When true (default), layerjs will use the native scrolling of the browser. This will have some implications. First, layerJS will insert helper div into the layer that will natively scroll in the layer div. Therefore, the layer itself will expand to the full stage. This shouldn't be used for layers on top as you can't click through. <br>
+When false, layerJS will move the frame using the transform CSS property. The layer itself will have a zero size which is ideal for layers on top of other content like menues of popups.
 </td>
 </tr>
 <tr>
