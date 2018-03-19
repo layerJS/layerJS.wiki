@@ -40,7 +40,7 @@ The name can be used to identify an element for example in links. The name takes
 </tr>
 <tr>
 <td colspan="4">
-The dimensions of the frame doesn't always match the dimensions of it's stage. With this property you can specify which fitting strategy to use. Possible values: width (default), height, responsive-width, responsive-height, repsonsive, fixed, elastic-width, elastic-height, responsive-width, responsive-height, fixed. <br/>
+The dimensions of the frame doesn't always match the dimensions of it's stage. With this property you can specify which fitting strategy to use. <br>Possible values: <br><b>width (default), height, responsive-width, responsive-height, repsonsive, fixed, elastic-width, elastic-height, responsive-width, responsive-height, fixed</b>. <br/>
 When a frame doesn't have a fitting strategy defined, it will use the fitting strategy that is defined on the layer.
 </td>
 </tr>
@@ -53,7 +53,7 @@ When a frame doesn't have a fitting strategy defined, it will use the fitting st
 <tr>
 <td colspan="4">
 Most fitting strategies (see lj-fit-to) will fit either the frames width or height into the stage. The other frame dimension will generally be too short or to long for the stage. This attribute controls how the frame is aligned to the stage borders initially. For example if you specify lj-fit-to="responsive-width" and lj-start-position="bottom" the frame will initially be scrolled down completely. <br>
-The following values are possible: top, bottom, left, right, center, top-left, top-right, bottom-left, bottom-right. Default is top-left.<br>
+Possible values:<br><b>top, bottom, left, right, center, top-left, top-right, bottom-left, bottom-right</b>. Default is top-left.<br>
 The combined values are good for the 'fixed' fitting strategy which has freedom in both dimensions.<br>
 Note: This will work regardless of scrolling being active or not. If scrolling is not active lj-start-position will determine the frame position for ever, in case of scrolling just the start position.
 </td>
@@ -70,6 +70,21 @@ Disables scrolling even if it would occur if one of the frame dimension is large
 </td>
 </tr>
 <tr>
+<td>lj-transition</td>
+<td align="center"></td>
+<td align="center">X</td>
+<td align="center">X</td>
+</tr>
+<tr>
+<td colspan="4">
+Specify the transition type. This is dependent on the layout (see next section). <br>
+For the slide layout:<b>left, right, up, down, fade, blur, zoomin, zoomout, slideOverLeft, slideOverRight, slideOverUp, slideOverDown, none, default</b>. Default is a left transition<br>
+For the canvas layout: <b>default</b>. Default is a motion that "zooms" to the position of the new active frame.<br>
+Note: If you specify the transition on the frame and two frames have different transitions, the old frame will move out with its own transition, while the new active frame will move in with its transition.<br>
+Note: You can also specify the transition in the link.
+</td>
+</tr>
+<tr>
 <td>lj-layout</td>
 <td align="center"></td>
 <td align="center">X</td>
@@ -78,8 +93,8 @@ Disables scrolling even if it would occur if one of the frame dimension is large
 <tr>
 <td colspan="4">
 Determines how frames are shown in a layer. Currently 2 layouts are supported:<br>
-"slide"(default): the slide layout will always show only one frame at a time (the active frame) which is fit into the stage according to the fitting mode. During a transition this frame is exchanged by the new active frame.
-"canvas": all frames have fixed positions on an infinite canvas. The active frame will be fit into the stage according to the fitting mode. Other frames will be visible if they overlap with the current frame. Transitions will "zoom" to the new active frame similar to the effect known from prezi.com
+<b>slide</b> (default): the slide layout will always show only one frame at a time (the active frame) which is fit into the stage according to the fitting mode. During a transition this frame is exchanged by the new active frame.<br>
+<b>canvas</b>: all frames have fixed positions on an infinite canvas. The active frame will be fit into the stage according to the fitting mode. Other frames will be visible if they overlap with the current frame. Transitions will "zoom" to the new active frame similar to the effect known from prezi.com
 </td>
 </tr>
 <tr>
