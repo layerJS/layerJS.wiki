@@ -260,6 +260,11 @@ Specifies how much the width of the frame should be scaled.
 <td align="center">X</td>
 </tr>
 <tr>
+<td colspan="4">
+Specifies how much the width of the frame should be scaled.
+</td>
+</tr>
+<tr>
 <td>lj-rotation</td>
 <td align="center"></td>
 <td align="center"></td>
@@ -270,10 +275,22 @@ Specifies how much the width of the frame should be scaled.
 Defines how much the element should be rotated.
 </td>
 </tr>
+</tbody>
+</table>
+
+## Fitting mode specific attributes
+
+<table>
+<thead>
 <tr>
-<td colspan="4">
-Specifies how much the height of the frame should be scaled.</td>
+<th>Attribute</th>
+<th align="center">Stage</th>
+<th align="center">Layer</th>
+<th align="center">Frame</th>
 </tr>
+</thead>
+<tbody>
+
 <tr>
 <td>lj-elastic-left</td>
 <td align="center"></td>
