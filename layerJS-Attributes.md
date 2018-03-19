@@ -70,6 +70,61 @@ Disables scrolling even if it would occur if one of the frame dimension is large
 </td>
 </tr>
 <tr>
+<td>lj-layout-type</td>
+<td align="center"></td>
+<td align="center">X</td>
+<td align="center"></td>
+</tr>
+<tr>
+<td colspan="4">
+Determines in which layout the frames are shown. Possible values: slide, canvas.
+</td>
+</tr>
+<tr>
+<td>lj-default-frame</td>
+<td align="center"></td>
+<td align="center">X</td>
+<td align="center"></td>
+</tr>
+<tr>
+<td colspan="4">
+This will contain the initial frame(name) that the layer should show.
+</td>
+</tr>
+<tr>
+<td>lj-native-scroll</td>
+<td align="center"></td>
+<td align="center">X</td>
+<td align="center"></td>
+</tr>
+<tr>
+<td colspan="4">
+When true, layerjs will use the native scrolling of the browser. When false it will use a non native scrolling mechanisme.
+</td>
+</tr>
+<tr>
+<td>lj-auto-width</td>
+<td align="center">X</td>
+<td align="center"></td>
+<td align="center"></td>
+</tr>
+<tr>
+<td colspan="4">
+The width of the stage will be adapted to the width of the layer. This attributes contains the name of the layer whose width we need to adapt.
+</td>
+</tr>
+<tr>
+<td>lj-auto-height</td>
+<td align="center">X</td>
+<td align="center"></td>
+<td align="center"></td>
+</tr>
+<tr>
+<td colspan="4">
+The height of the stage will be adapted to the height of the layer. This attributes contains the name of the layer whose height we need to adapt.
+</td>
+</tr>
+<tr>
 <td>lj-width</td>
 <td align="center"></td>
 <td align="center"></td>
@@ -223,72 +278,6 @@ Contains the frame name of the neighbor at the up direction.
 <tr>
 <td colspan="4">
 Defines how much the element should be rotated.
-</td>
-</tr>
-<tr>
-<td>lj-no-scrolling</td>
-<td align="center"></td>
-<td align="center"></td>
-<td align="center">X</td>
-</tr>
-<tr>
-<td colspan="4">
-Specifies if there should be scrolling.
-</td>
-</tr>
-<tr>
-<td>lj-layout-type</td>
-<td align="center"></td>
-<td align="center">X</td>
-<td align="center"></td>
-</tr>
-<tr>
-<td colspan="4">
-Determines in which layout the frames are shown. Possible values: slide, canvas.
-</td>
-</tr>
-<tr>
-<td>lj-default-frame</td>
-<td align="center"></td>
-<td align="center">X</td>
-<td align="center"></td>
-</tr>
-<tr>
-<td colspan="4">
-This will contain the initial frame(name) that the layer should show.
-</td>
-</tr>
-<tr>
-<td>lj-native-scroll</td>
-<td align="center"></td>
-<td align="center">X</td>
-<td align="center"></td>
-</tr>
-<tr>
-<td colspan="4">
-When true, layerjs will use the native scrolling of the browser. When false it will use a non native scrolling mechanisme.
-</td>
-</tr>
-<tr>
-<td>lj-auto-width</td>
-<td align="center">X</td>
-<td align="center"></td>
-<td align="center"></td>
-</tr>
-<tr>
-<td colspan="4">
-The width of the stage will be adapted to the width of the layer. This attributes contains the name of the layer whose width we need to adapt.
-</td>
-</tr>
-<tr>
-<td>lj-auto-height</td>
-<td align="center">X</td>
-<td align="center"></td>
-<td align="center"></td>
-</tr>
-<tr>
-<td colspan="4">
-The height of the stage will be adapted to the height of the layer. This attributes contains the name of the layer whose height we need to adapt.
 </td>
 </tr>
 </tbody>
