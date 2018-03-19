@@ -1,5 +1,5 @@
 # layerJS Attributes
-The behaviour of layerJS can be completely controlled by HTML attributes and links. This article gives you a full list attributes, their description and to which layerJS elements they can be attached to.
+The behaviour of layerJS can be completely controlled by HTML attributes and links. This article gives you a full list of attributes, their description and to which layerJS elements they can be attached to.
 <table>
 <thead>
 <tr>
