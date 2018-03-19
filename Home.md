@@ -1,6 +1,6 @@
 # Introduction #
 
-layerJS is an open source Javascript UI/UX library allowing intuitive, visually intense, mobile app-like experiences for web apps and websites.
+layerJS is an open source Javascript UI/UX library allowing to create intuitive, visually intense, mobile app-like experiences for web apps and websites in pure HTML.
 
 Dynamic modifications in a UI are not arbitrary but follow clear patterns:
 
@@ -10,6 +10,8 @@ Dynamic modifications in a UI are not arbitrary but follow clear patterns:
 layerJS introduces the Stage-Frame concept. Frames are arbitrary HTML fragments - the content of your site - that can be fit into Stages (viewports) dynamically. The root Stage is usually the browser window and its Frames represent sub pages or app screens. Frames can be exchanged within Stages using animated transitions like swipes, fades or 3D transitions. Frames can be placed on overlapping layers allowing effects like floating menus or parallax backgrounds.
 
 layerJS supports directional touch and touchpad gestures to trigger transitions.  Use your fingers to pull down menus or swipe through a list of sub pages. Transitions can further be triggered through API calls or above mentioned links.
+
+layerJS can be completely controlled by pure HTML. It is controlled by [HTML attributes](layerJS-Attributes) and HTML links. 
 
 ## Documentation ##
 
@@ -21,7 +23,7 @@ layerJS supports directional touch and touchpad gestures to trigger transitions.
 - [State](State)
 - [Router](Router)
   - [HashRouter](HashRouter)
-- [Attributes](Attributes)
+- [Attributes](layerJS-Attributes)
 
 ## Quickstart
 
