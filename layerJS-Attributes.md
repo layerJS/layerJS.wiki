@@ -185,6 +185,23 @@ The width of the stage will be adapted to the width of the layer. This attribute
 The height of the stage will be adapted to the height of the layer. This attributes contains the name of the layer whose height we need to adapt.
 </td>
 </tr>
+</tbody>
+</table>
+
+## Layout specific attributes
+
+### Canvas layout
+
+<table>
+<thead>
+<tr>
+<th>Attribute</th>
+<th align="center">Stage</th>
+<th align="center">Layer</th>
+<th align="center">Frame</th>
+</tr>
+</thead>
+<tbody>
 <tr>
 <td>lj-width</td>
 <td align="center"></td>
