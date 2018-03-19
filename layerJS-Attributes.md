@@ -70,14 +70,16 @@ Disables scrolling even if it would occur if one of the frame dimension is large
 </td>
 </tr>
 <tr>
-<td>lj-layout-type</td>
+<td>lj-layout</td>
 <td align="center"></td>
 <td align="center">X</td>
 <td align="center"></td>
 </tr>
 <tr>
 <td colspan="4">
-Determines in which layout the frames are shown. Possible values: slide, canvas.
+Determines how frames are shown in a layer. Currently 2 layouts are supported:<br>
+"slide"(default): the slide layout will always show only one frame at a time (the active frame) which is fit into the stage according to the fitting mode. During a transition this frame is exchanged by the new active frame.
+"canvas": all frames have fixed positions on an infinite canvas. The active frame will be fit into the stage according to the fitting mode. Other frames will be visible if they overlap with the current frame. Transitions will "zoom" to the new active frame similar to the effect known from prezi.com
 </td>
 </tr>
 <tr>
