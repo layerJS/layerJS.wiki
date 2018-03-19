@@ -1,5 +1,5 @@
-# Attributes
-This list show all the attributes that can be used in layerjs and to which views you can apply them.
+# layerJS Attributes
+The behaviour of layerJS can be completely controlled by HTML attributes and links. This article gives you a full list attributes, their description and to which layerJS elements they can be attached to.
 <table>
 <thead>
 <tr>
@@ -18,7 +18,7 @@ This list show all the attributes that can be used in layerjs and to which views
 </tr>
 <tr>
 <td colspan="4">
-This property defines the role of the element within layerjs. Possible values are: stage, layer, frame.
+This property defines the type of the element within layerjs. Possible values are: stage, layer, frame.
 </td>
 </tr>
 <tr>
@@ -29,18 +29,8 @@ This property defines the role of the element within layerjs. Possible values ar
 </tr>
 <tr>
 <td colspan="4">
-Here you can define a name for an element. This name will be used by layerjs to identify an element.
+The name can be used to identify an element for example in links. The name takes precedence to the element's id. If not given the elements id is taken or a generic name (e.g. frame[0]) is automatically chosen.
 </td>
-</tr>
-<tr>
-<td>lj-id</td>
-<td align="center">X</td>
-<td align="center">X</td>
-<td align="center">X</td>
-</tr>
-<tr>
-<td colspan="4">
-Here you can define a id for an element. This value has to be unique.</td>
 </tr>
 <tr>
 <td>lj-width</td>
