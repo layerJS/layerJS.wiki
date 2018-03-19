@@ -210,7 +210,7 @@ The height of the stage will be adapted to the height of the layer. This attribu
 </tr>
 <tr>
 <td colspan="4">
-Specifies the width of a view.</td>
+Specifies the width of a view. This can also be done by CSS.</td>
 </tr>
 <tr>
 <td>lj-height</td>
@@ -220,7 +220,7 @@ Specifies the width of a view.</td>
 </tr>
 <tr>
 <td colspan="4">
-Specifies the height of a view.</td>
+Specifies the height of a view. This can also be done by CSS.</td>
 </tr>
 <tr>
 <td>lj-x</td>
@@ -230,7 +230,7 @@ Specifies the height of a view.</td>
 </tr>
 <tr>
 <td colspan="4">
-Specifies the X coordinate of a view.</td>
+Specifies the X coordinate of a view on the infinite canvas. This CANNOT be done by CSS.</td>
 </tr>
 <tr>
 <td>lj-y</td>
@@ -240,7 +240,7 @@ Specifies the X coordinate of a view.</td>
 </tr>
 <tr>
 <td colspan="4">
-Specifies the Y coordinate of a view.</td>
+Specifies the Y coordinate of a view on the infinite canvas. This CANNOT be done by CSS.</td>
 </tr>
 <tr>
 <td>lj-scale-x</td>
@@ -258,6 +258,17 @@ Specifies how much the width of the frame should be scaled.
 <td align="center"></td>
 <td align="center"></td>
 <td align="center">X</td>
+</tr>
+<tr>
+<td>lj-rotation</td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center">X</td>
+</tr>
+<tr>
+<td colspan="4">
+Defines how much the element should be rotated.
+</td>
 </tr>
 <tr>
 <td colspan="4">
@@ -303,17 +314,6 @@ Elastic fitting frames have kind of margin areas which contain dispensable conte
 <tr>
 <td colspan="4">
 Elastic fitting frames have kind of margin areas which contain dispensable content. This specifies the bottom dispensable content.</td>
-</tr>
-<tr>
-<td>lj-rotation</td>
-<td align="center"></td>
-<td align="center"></td>
-<td align="center">X</td>
-</tr>
-<tr>
-<td colspan="4">
-Defines how much the element should be rotated.
-</td>
 </tr>
 </tbody>
 </table>
