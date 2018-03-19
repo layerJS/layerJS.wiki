@@ -105,7 +105,7 @@ Determines how frames are shown in a layer. Currently 2 layouts are supported:<b
 </tr>
 <tr>
 <td colspan="4">
-This will contain the initial frame(name) that the layer should show.
+This specifies the frame(name) that the layer should show initially.
 </td>
 </tr>
 <tr>
