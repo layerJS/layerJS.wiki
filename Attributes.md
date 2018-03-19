@@ -33,6 +33,43 @@ The name can be used to identify an element for example in links. The name takes
 </td>
 </tr>
 <tr>
+<td>lj-fit-to</td>
+<td align="center"></td>
+<td align="center">X</td>
+<td align="center">X</td>
+</tr>
+<tr>
+<td colspan="4">
+The dimensions of the frame doesn't always match the dimensions of it's stage. With this property you can specify which fitting strategy to use. Possible values: width (default), height, responsive-width, responsive-height, repsonsive, fixed, elastic-width, elastic-height, responsive-width, responsive-height, fixed. <br/>
+When a frame doesn't have a fitting strategy defined, it will use the fitting strategy that is defined on the layer.
+</td>
+</tr>
+<tr>
+<td>lj-start-position</td>
+<td align="center"></td>
+<td align="center">X</td>
+<td align="center">X</td>
+</tr>
+<tr>
+<td colspan="4">
+Most fitting strategies (see lj-fit-to) will fit either the frames width or height into the stage. The other frame dimension will generally be too short or to long for the stage. This attribute controls how the frame is aligned to the stage borders initially. For example if you specify lj-fit-to="responsive-width" and lj-start-position="bottom" the frame will initially be scrolled down completely. <br>
+The following values are possible: top, bottom, left, right, center, top-left, top-right, bottom-left, bottom-right. Default is top-left.<br>
+The combined values are good for the 'fixed' fitting strategy which has freedom in both dimensions.<br>
+Note: This will work regardless of scrolling being active or not. If scrolling is not active lj-start-position will determine the frame position for ever, in case of scrolling just the start position.
+</td>
+</tr>
+<tr>
+<td>lj-no-scrolling</td>
+<td align="center"></td>
+<td align="center">X</td>
+<td align="center">X</td>
+</tr>
+<tr>
+<td colspan="4">
+Disables scrolling even if it would occur if one of the frame dimension is larger than the stage. Boolean ("true"/"false"). Default is "false"
+</td>
+</tr>
+<tr>
 <td>lj-width</td>
 <td align="center"></td>
 <td align="center"></td>
@@ -94,18 +131,6 @@ Specifies how much the width of the frame should be scaled.
 Specifies how much the height of the frame should be scaled.</td>
 </tr>
 <tr>
-<td>lj-fit-to</td>
-<td align="center"></td>
-<td align="center">X</td>
-<td align="center">X</td>
-</tr>
-<tr>
-<td colspan="4">
-The dimensions of the frame doesn't always match the dimensions of it's stage. With this property we can specify which  fitting strategy to use. Possible values: width (default), height, elastic-width, elastic-height, responsive-width, responsive-height, fixed. <br/>
-When a frame doesn't have a fitting strategy defined, it will use the fitting strategy that is defined on the layer.
-</td>
-</tr>
-<tr>
 <td>lj-elastic-left</td>
 <td align="center"></td>
 <td align="center"></td>
@@ -145,17 +170,6 @@ Elastic fitting frames have kind of margin areas which contain dispensable conte
 <tr>
 <td colspan="4">
 Elastic fitting frames have kind of margin areas which contain dispensable content. This specifies the bottom dispensable content.</td>
-</tr>
-<tr>
-<td>lj-start-position</td>
-<td align="center"></td>
-<td align="center"></td>
-<td align="center">X</td>
-</tr>
-<tr>
-<td colspan="4">
-When the frame is too big for it's stage, you can define a start (scroll) position for the frame. Pos values are: top, bottom, center, left, right, x% (a precentage), x ( a fixed number).
-</td>
 </tr>
 <tr>
 <td>lj-neighbors.l</td>
