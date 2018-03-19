@@ -121,6 +121,49 @@ When false, layerJS will move the frame using the transform CSS property. The la
 </td>
 </tr>
 <tr>
+<td>lj-neighbors.l</td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center">X</td>
+</tr>
+<tr>
+<td colspan="4">
+Specifies the name of the frame left of the current frame. Used for swiping to the right on touchpad or touchscreens.
+</td>
+</tr>
+<tr>
+<td>lj-neighbors.r</td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center">X</td>
+</tr>
+<tr>
+<td colspan="4">
+Specifies the name of the frame right of the current frame. Used for swiping to the left on touchpad or touchscreens.
+</tr>
+<tr>
+<td>lj-neighbors.t</td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center">X</td>
+</tr>
+<tr>
+<td colspan="4">
+Specifies the name of the frame on top of the current frame. Used for swiping to the down on touchpad or touchscreens.
+</td>
+</tr>
+<tr>
+<td>lj-neighbors.b</td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center">X</td>
+</tr>
+<tr>
+<td colspan="4">
+Specifies the name of the frame below of the current frame. Used for swiping to the up on touchpad or touchscreens.
+</td>
+</tr>
+<tr>
 <td>lj-auto-width</td>
 <td align="center">X</td>
 <td align="center"></td>
@@ -243,49 +286,6 @@ Elastic fitting frames have kind of margin areas which contain dispensable conte
 <tr>
 <td colspan="4">
 Elastic fitting frames have kind of margin areas which contain dispensable content. This specifies the bottom dispensable content.</td>
-</tr>
-<tr>
-<td>lj-neighbors.l</td>
-<td align="center"></td>
-<td align="center"></td>
-<td align="center">X</td>
-</tr>
-<tr>
-<td colspan="4">
-Contains the frame name of the neighbor at the right direction.
-</td>
-</tr>
-<tr>
-<td>lj-neighbors.r</td>
-<td align="center"></td>
-<td align="center"></td>
-<td align="center">X</td>
-</tr>
-<tr>
-<td colspan="4">
-Contains the frame name of the neighbor at the left direction.</td>
-</tr>
-<tr>
-<td>lj-neighbors.t</td>
-<td align="center"></td>
-<td align="center"></td>
-<td align="center">X</td>
-</tr>
-<tr>
-<td colspan="4">
-Contains the frame name of the neighbor at the down direction.
-</td>
-</tr>
-<tr>
-<td>lj-neighbors.b</td>
-<td align="center"></td>
-<td align="center"></td>
-<td align="center">X</td>
-</tr>
-<tr>
-<td colspan="4">
-Contains the frame name of the neighbor at the up direction.
-</td>
 </tr>
 <tr>
 <td>lj-rotation</td>
