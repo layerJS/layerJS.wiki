@@ -2,10 +2,10 @@
 
 Frames are the principal containers of web content in layerJS. They are `<div>`s with custom data attributes which control their behavior.
 ```
-<div data-lj-type="frame" data-lj-name="frame1" data-lj-fit-to="width" data-lj-start-position="top"
-data-lj-neighbors.b="frame2">
-    Lorem ipsum dolor sit amet, consectetur adipiscing elit. Praesent eget est sed odio facilisis dapibus at ut nisl. Quisque purus mi, laoreet nec orci in, finibus finibus metus. Maecenas vel pretium dolor.
-  </div>
+<div lj-type="frame" id="frame1" lj-fit-to="width" lj-start-position="top"
+lj-neighbors.b="frame2">
+  ...
+</div>
 ```
 
 # Custom data attributes #
