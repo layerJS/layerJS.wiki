@@ -1,5 +1,3 @@
-# Layouts
-
 Layouts determine how frames are shown and which transitions are possible. Layouts are specific to layers, so different layers in a stage can have different layouts. The layout can be chosen by adding the attribute 
 ```
 lj-layout-type="..."
