@@ -42,6 +42,27 @@ Then use a link the refers the file with the frame to be loaded
 ```
 The filerouter will load the other files as an ajax request (Note: it needs to be on the same domain or CORS needs to be active on the server). It will analyze the stage-layer-frame hierarchy of the new file, matches common parts with the current file and adds new frames to the current hierarchy. Then it identifies the frames that should be active in the new file and does the correponsing transitions in the current file.
 
+*Important* The structures of the files need to be similar. For example
+```
+file1.html
+<body lj-type="stage" lj-router="filerouter">
+  <div lj-type="layer" id="contentlayer">
+    <div lj-type="frame" id="frame1">
+    </div>
+  </div>
+</body>
+```
+```
+file2.html
+<body lj-type="stage" lj-router="filerouter">
+  <div lj-type="layer" id="contentlayer">
+    <div lj-type="frame" id="frame2">
+    </div>
+  </div>
+</body>
+```
+a link `<a href="./file2.html"></a>` will dynamically add "frame2" to "contentlayer" in the current page and do a transition from frame1 to frame2.
+
 ## Static router ##
 > *Note: the static router is currently being revised and not working in the current version*
 
