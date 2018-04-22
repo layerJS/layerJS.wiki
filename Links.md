@@ -76,10 +76,22 @@ layerJS.router.addStaticRoute("/awesome",["stage1.layer1.frame2","stage2.layer2.
 ```
 will trigger transitions in layer1 and layer2 if the user goes to /awesome.
 
-##Advanced usage
+# Advanced usage
 
+## no-url
 By adding 
 ```
 lj-no-url="true"
 ```
 to the layer, the state of that layer is not shown in the url. This is helpful for opening and closing menues, etc. so for state changes that you don't need to save in a deeplink or want to go through in history. 
+
+## Interstage transitions
+
+Interstage transitions allow sending frames from one stage to another, creating effect like "zooming" a card in a grid to fullscreen while leaving all other cards in the grid. 
+
+Interstage transitions work similar as normal transitions. You simply need to specify the target layer in front of the frame. Here is an example with the has router:
+
+```
+<a href="#newlayer.frame1">fullscreen</a>
+```
+
