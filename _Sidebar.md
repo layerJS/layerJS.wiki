@@ -2,7 +2,7 @@
 - [The Stage-Frame concept](Stage-Frame-Concept)
 - [layerJS Attribute Reference](layerJS-Attributes)
 - [Links](Links)
-- [Fitting](Frame-Fitting)
+- [Fitting & Scrolling](Frame-Fitting)
 - [Transitions](Transitions)
 - [Layouts](Layouts)
 - [Gestures & Scrolling](Gestures_Scrolling)
