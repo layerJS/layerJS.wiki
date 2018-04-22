@@ -11,7 +11,7 @@ layerJS introduces the Stage-Frame concept. Frames are arbitrary HTML fragments 
 
 layerJS supports directional touch and touchpad gestures to trigger transitions.  Use your fingers to pull down menus or swipe through a list of sub pages. Transitions can further be triggered through API calls or above mentioned links.
 
-layerJS can be completely controlled by pure HTML. It is controlled by [HTML attributes](layerJS-Attributes) and HTML links.
+layerJS can be completely controlled by pure HTML. It is controlled by [HTML attributes](layerJS-Attributes) and [HTML links](Links).
 
 ## Documentation ##
 
