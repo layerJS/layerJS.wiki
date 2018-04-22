@@ -1,5 +1,3 @@
-# Links #
-
 In layerJS, the layout of the page is fully controlled by the hierarchy of stages, layers and frames and their attributes. Links control how this layout is dynamically changed upon user interaction.
 
 Using links for triggering the transition has 3 advantages. First, it's easy using a mechanism that is known since the beginning of HTML. Second, every transition creates a new history entry. You can use the browser back and forward buttons to navigate through your application. Third, connecting the UI state with the URL allows you the create deep links into your application.
