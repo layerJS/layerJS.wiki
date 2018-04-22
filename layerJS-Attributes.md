@@ -1,4 +1,3 @@
-# layerJS Attributes
 The behaviour of layerJS can be completely controlled by HTML attributes and links. This article gives you a full list of attributes.
 
 layerJS elements are structured in nested [stage-layer-frame hierarchies](Stage-Frame-Concept) which look in its simplest from as follows:
