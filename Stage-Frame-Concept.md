@@ -4,7 +4,7 @@ layerJS introduces the Stage-Frame concept. Frames are arbitrary HTML fragments 
 
 A stage in layerJS represent a viewport, a rectangular area within which things can happen. What happens is that frames - rectangular areas with site content - can be shown and transitions between frames can occur. A transitions “fits” a particular frame in the stage, moving the former frame out of focus. 
 
-In the most simple case, if the stage and the frame have the same aspect ratio, fitting means that frame’s top left corner will be at the stage’s top-left corner and frame’s top right corner will be at the stage’s top-right corner and so on for the other 2 corners. If the aspect ratios are different, the fitting depends on the `fit-to`property of the frame. Details can be found in the [Frames](Frames-Fitting) page. 
+In the most simple case, if the stage and the frame have the same aspect ratio, fitting means that frame’s top left corner will be at the stage’s top-left corner and frame’s top right corner will be at the stage’s top-right corner and so on for the other 2 corners. If the aspect ratios are different, the fitting depends on the `fit-to`property of the frame. Details can be found in the [Frames](Frame-Fitting) page. 
 
 ![Stage-Frame-Layers](img/layers_white_wiki.jpg)
 
