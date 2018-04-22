@@ -19,7 +19,7 @@ layerJS can be completely controlled by pure HTML. It is controlled by [HTML att
 - [The Stage-Frame concept](Stage-Frame-Concept)
 - [layerJS Attribute Reference](layerJS-Attributes)
 - [Links](Lins)
-- [Fitting](Frame-Fitting)
+- [Fitting & Scrolling](Frame-Fitting)
 - [Transitions](Transitions)
 
 ## Quickstart
