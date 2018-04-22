@@ -39,3 +39,16 @@ In non-native scrolling, layerjs will take full responsibility of the scrolling 
 
 # Gestures
 layerJS supports mouse, wheel, touch and touchpad gestures. These gestures enables you to move within the frames or trigger a the layer to move to an other frame. You can uses your fingers (or mouse) to pull down menus or swipe through a list of frames.
+## data-lj-neighbors
+When you scroll or swipe in a frame and you hit the border of that frame, the layer can transition to another frame. These frames are called neighbors. A frame can have 4 neighbors and they are identified by their data-lj-name.
+
+  - neighbors.b = Up direction
+  - neighbors.t = Down direction
+  - neighbors.l = Right direction
+  - neighbors.r = Left direction
+
+```
+<div data-lj-type="frame" data-lj-name="frame1" data-lj-neighbors.b="frame2" data-lj-neighbors.t="frame3" data-lj-neighbors.l="frame3" data-lj-neighbors.r="frame4">
+    Lorem ipsum dolor sit amet, consectetur adipiscing elit. Praesent eget est sed odio facilisis dapibus at ut nisl. Quisque purus mi, laoreet nec orci in, finibus finibus metus. Maecenas vel pretium dolor.
+  </div>
+```
