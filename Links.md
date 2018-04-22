@@ -75,3 +75,11 @@ will add a static route that will transition to frame1 if a link to â€œ/frame1â€
 layerJS.router.addStaticRoute("/awesome",["stage1.layer1.frame2","stage2.layer2.frame6"])
 ```
 will trigger transitions in layer1 and layer2 if the user goes to /awesome.
+
+##Advanced usage
+
+By adding 
+```
+lj-no-url="true"
+```
+to the layer, the state of that layer is not shown in the url. This is helpful for opening and closing menues, etc. so for state changes that you don't need to save in a deeplink or want to go through in history. 
