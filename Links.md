@@ -94,4 +94,12 @@ Interstage transitions work similar as normal transitions. You simply need to sp
 ```
 <a href="#newlayer.frame1">fullscreen</a>
 ```
+You can move the frame back with:
+```
+<a href="#oldlayer.frame1">fullscreen</a>
+```
+Note: both transitions will make frame1 the active frame in the target layer. if that is not desired use '$' at the end of the path :
+```
+<a href="#oldlayer.frame1$">fullscreen</a>
+```
 
