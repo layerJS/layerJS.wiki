@@ -1,5 +1,3 @@
-# Transitions
-
 Every Layer has an active Frame. Transitions are exchanging the current active Frame of a Layer with a target Frame using an animation. Different transition types exist, including
 - left
 - right 
