@@ -20,6 +20,7 @@ layerJS can be completely controlled by pure HTML. It is controlled by [HTML att
 - [layerJS Attribute Reference](layerJS-Attributes)
 - [Links](Lins)
 - [Fitting](Frame-Fitting)
+- [Transitions](Transitions)
 
 ## Quickstart
 
