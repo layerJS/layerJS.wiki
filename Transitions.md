@@ -15,6 +15,6 @@ The active Frame can become the special "!none" Frame in which case no Frame is 
 <div lj-type="frame" lj-transition="left"></div>
 ```
 
-Layouts define which Frames are shown where. The default Layout is the Slide-Layout which only shows the active Frame fitted into the Stage. During a transition the current Frame and the target Frame are shown. See also [Layouts](Layouts).
+Transitions are also influenced by Layouts which define which Frames are shown. The default Layout is the Slide-Layout which only shows the active Frame fitted into the Stage. This is the simplest layout and supports all above defined transitions. See also [Layouts](Layouts).
 
-Interstage transitions allow sending Frames across Layers and Stages. This allows for example to "zoom" a Frame from a grid to fullscreen.
+Interstage transitions allow sending Frames across Layers and Stages. These transitions will simply "zoom" the frame from its current positions (stage) to the new stage. Here only the "zooming" transition is supported and not the ones stated above.
