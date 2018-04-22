@@ -1,5 +1,3 @@
-# State
-
 LayerJs keeps track of the layerJS state of the HTML document. The state describes which frame is active in which layer (and stage).  This is done by the state object which is implemented as a singleton. The state is kept as an array of strings. Each string has a specific format to uniquely identify each active frame in the document.
 
 
