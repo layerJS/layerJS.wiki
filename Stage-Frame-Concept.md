@@ -18,9 +18,9 @@ Second, transitions in one layer are independent of the other layer. Also, each 
 
 Stages, Layers and Frames are defined `<div>`s in your HTML code. 
 ```
-<div data-lj-type="stage">
-    <div data-lj-type="layer" data-lj-defaultFrame="main" >
-        <div data-lj-type="frame" data-lj-name="main" data-lj-fitTo="width" data-lj-startPostion="top" width="1440">
+<div lj-type="stage">
+    <div lj-type="layer" lj-defaultFrame="main" >
+        <div lj-type="frame" id="main" lj-fitTo="responsive-width" lj-startPostion="top">
             … your HTML content …
         </div>
         … next frame … 
