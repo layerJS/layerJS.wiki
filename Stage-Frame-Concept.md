@@ -1,5 +1,3 @@
-# Stage-Frame concept #
-
 layerJS introduces the Stage-Frame concept. Frames are arbitrary HTML fragments - the content of your site - that can be fit into Stages (viewports) dynamically. The root Stage is usually the browser window and its Frames represent sub pages or app screens. Frames can be exchanged within Stages using animated transitions like swipes, fades or 3D transitions. Stages and Frames can be nested such that a slider can exists within an animated frame. Frames can be placed on overlapping layers allowing effects like floating menus or parallax backgrounds.
 
 A stage in layerJS represent a viewport, a rectangular area within which frames are shown. Usually there is one frame shown at a time, the active frame. A transitions “fits” a new frame in the stage, moving the former frame out of focus, making the new frame the active frame. 
