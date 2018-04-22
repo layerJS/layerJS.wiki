@@ -1,5 +1,3 @@
-# Fitting behaviour and scrolling
-
 Frames are the principal containers of web content in layerJS. They are `<div>`s with custom data attributes which control their behavior.
 ```
 <div lj-type="frame" id="frame1" lj-fit-to="width" lj-start-position="top"
