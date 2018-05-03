@@ -71,6 +71,25 @@ Example:
 ```
 layerJS.getState().transitionTo(['menulayer.!none','backdrop.!none','contentlayer.frame2'],{type:'left', duration: '500'});
 ```
+### exportState
+
+```
+State.exportState():array
+```
+returns an array of active paths in the current document
+<table>
+<tr>
+<td><b>Parameter</b> </td><td> <b>Description</b> </td>
+</tr>
+<tr>
+<td>returns: array </td><td> returns an array of paths. This has the same syntax as the parameter to State.transitionsTo(), eg. ["stage1.contentlayer.frame2","stage1.menulayer.menu"]. You can feed this (or a subset) back into transitionTo. </td>
+</tr>
+</table>
+Example:
+
+```
+layerJS.getState().exportState();
+```
 
 ## Layer Methods ##
 ### transitionTo
