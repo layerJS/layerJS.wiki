@@ -171,3 +171,34 @@ Example:
 ```
 layerJS.select('#layerid').scrollTo(0, 200,{duration: '500'});
 ```
+## Events ##
+### stateChanged
+
+```
+State.on('stateChanged', callback: function())
+```
+will trigger the callback function whenever thes state is changed.
+
+Example:
+```
+layerJS.getState().on('stateChanged', function(){ ... });
+```
+
+### transitionPrepared
+
+```
+Layer.on('transitionPrepared', callback: function())
+```
+will trigger right before the transition animation actually starts. if more than one transition will be run at the same time those will actually start at the same time.
+```
+layerJS.select('menulayer').on('transitionPrepared', function(){ ... });
+```
+### transitionFinished
+
+```
+Layer.on('transitionFinished', callback: function(framename))
+```
+will trigger after the transition animations ends. Will provide the new active framename as parameter.
+```
+layerJS.select('menulayer').on('transitionFinished', function(framename){ ... });
+```
