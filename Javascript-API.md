@@ -90,6 +90,26 @@ Example:
 ```
 layerJS.getState().exportState();
 ```
+## Router Methods ##
+### navigate
+
+```
+Router.navigate(url_fragment: string)
+```
+can be used to change the state using the link syntax of the [hashrouter](Links).
+<table>
+<tr>
+<td><b>Parameter</b> </td><td> <b>Description</b> </td>
+</tr>
+<tr>
+<td>url_fragment </td><td> the "hash" part of the url in the format of the hashrouter. e.g. "#contentlayer.frame2;menulayer.!none" </td>
+</tr>
+</table>
+Example:
+
+```
+layerJS.router.navigate('#contentlayer.frame2;menulayer.!none');
+```
 
 ## Layer Methods ##
 ### transitionTo
