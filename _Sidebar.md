@@ -2,6 +2,7 @@
 - [The Stage-Frame concept](Stage-Frame-Concept)
 - [layerJS Attribute Reference](layerJS-Attributes)
 - [Links](Links)
+- [JavaScript API](Javascript-API)
 - [Fitting & Scrolling](Frame-Fitting)
 - [Transitions](Transitions)
 - [Layouts](Layouts)
