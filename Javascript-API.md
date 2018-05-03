@@ -40,8 +40,39 @@ Example:
 ```
 layerJS.getState();
 ```
+## State Methods ##
+### transitionTo
 
-## layer Methods ##
+```
+State.transitionTo(state: array, transitionOptions: object|array)
+```
+can be used to change the state of one or more layers. This will be animated according to the transitionOptions.
+<table>
+<tr>
+<td><b>Parameter</b> </td><td> <b>Description</b> </td>
+</tr>
+<tr>
+<td>state </td><td> an array of paths. A path is a string representing the active frame in a layer. e.g. "stage1.contentlayer.frame2" will make frame2 the active frame in contentlayer which is in stage1. The begining of the path can be omitted if the path is unique e.g. "contentlayer.frame2" or even "frame2" </td>
+</tr>
+<tr>
+<td> transitionOptions </td><td> array of transitons object or a single object:<pre>
+{
+   type: transition type, e.g. "left",
+   duration: time in milliseconds,
+   startPosition: initial scroll position, e.g. "top"
+}
+</pre>
+if only one object is given it will be used for all layers that are changed. otherwiese provide one transitionObject for each path your specify.
+</td>
+</tr>
+</table>
+Example:
+
+```
+layerJS.getState().transitionTo(['menulayer.!none','backdrop.!none','contentlayer.frame2'],{type:'left', duration: '500'});
+```
+
+## Layer Methods ##
 ### transitionTo
 
 ```
