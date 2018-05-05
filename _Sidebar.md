@@ -8,3 +8,4 @@
 - [Gestures & Scrolling](Gestures_Scrolling)
 - [State](State)
 - [JavaScript API](Javascript-API)
+- [FAQ](http://layerjs.org/faq.html)
