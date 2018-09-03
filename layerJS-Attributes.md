@@ -4,13 +4,33 @@ layerJS elements are structured in nested [stage-layer-frame hierarchies](Stage-
 ```
 <div lj-type="stage">
     <div lj-type="layer">
-        <div lj-type="frame" >
+        <div lj-type="frame" id="frameid">
             … your HTML code …
         </div>
     </div>
 </div>
 ```
-The attributes can be attached to the different element types in this hierarchy as indicated in the list below.
+Each of the 3 types of elements can be controlled by various HTML attributes. All layerJS attributes start with `data-lj-`(strictly HTML compliant) or `lj-`(short form). 
+
+Example:
+```
+<div lj-type="frame" id="frameid" lj-transition="fade">
+  … your HTML code …
+</div>
+```
+
+Alternatively the behaviour can be controlled by CSS custome attributes. Most attributes (except **lj-name**, **lj-type**) can also defined in CSS. Attributes in CSS always start with `--lj-`.
+```
+#frameid {
+  --lj-transition: left;
+}
+```
+
+Note: CSS properties take precedence before HTML attributes. 
+
+## List of attributes
+
+The different attributes and their functions are defined below. Each attribute can be used in the `data-lj-` or `lj-`form in HTML or in the `--lj-` form in CSS. For simplicity the table below only shows the `lj-`form.
 
 <table>
 <thead>
