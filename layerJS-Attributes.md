@@ -19,7 +19,7 @@ Example:
 </div>
 ```
 
-Alternatively the behaviour can be controlled by CSS custome attributes. Most attributes (except **lj-name**, **lj-type**) can also defined in CSS. Attributes in CSS always start with `--lj-`.
+Alternatively the behaviour can be controlled by CSS custom attributes. Most attributes (except **lj-name**, **lj-type**) can also be defined in CSS. Attributes in CSS always start with `--lj-`.
 ```
 #frameid {
   --lj-transition: left;
