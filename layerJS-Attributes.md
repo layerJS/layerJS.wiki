@@ -4,7 +4,7 @@ layerJS elements are structured in nested [stage-layer-frame hierarchies](Stage-
 ```
 <div lj-type="stage">
     <div lj-type="layer">
-        <div lj-type="frame" id="frameid">
+        <div lj-type="frame">
             … your HTML code …
         </div>
     </div>
@@ -14,7 +14,7 @@ Each of the 3 types of elements can be controlled by various HTML attributes. Al
 
 Example:
 ```
-<div lj-type="frame" id="frameid" lj-transition="fade">
+<div lj-type="frame" lj-transition="fade">
   … your HTML code …
 </div>
 ```
