@@ -1,4 +1,4 @@
-# layerJS GSoC 2016 project#
+# layerJS GSoC 2019 project #
 
 layerJS applies for Google Summer of Code 2019. This page gives an overview about all tasks and ideas for students in the summer program. You can chose any of the ideas, combine several of them or add you own and use them to create your application.
 
