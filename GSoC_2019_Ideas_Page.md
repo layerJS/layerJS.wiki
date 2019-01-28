@@ -37,4 +37,9 @@ Wordpress is one of the most used hosting platforms for websites. It would be gr
 The goal will be to create a sample wordpress theme that takes advantage of layerJS Stage-Frame concept. Menus and Posts should be rendered on separate frames in different layers. New content needs to be loaded dynamically, potentially be split into parts and added as new frames. 
 
 This should be done without modifying wordpress itself, but rather by injecting layerJS and glue code into the theme.
- 
+
+## Idea 4: TypeScript conversion ##
+
+TypeScript is designed for development of large applications and transcompiles to JavaScript. As TypeScript is a superset of JavaScript, existing JavaScript programs are also valid TypeScript programs. TypeScript may be used to develop JavaScript applications for both client-side and server-side (Node.js) execution. TypeScript supports definition files that can contain type information of existing JavaScript libraries, much like C++ header files can describe the structure of existing object files. This enables other programs to use the values defined in the files as if they were statically typed TypeScript entities.
+
+LayerJS writting in plain JavaScript. The goal would be to convert the existing JavaScript codebase to a TypeScript codebase. This would make the LayerJS code mucher cleaner and clearer so that is can be easier to use in other TypeScript based applications.
