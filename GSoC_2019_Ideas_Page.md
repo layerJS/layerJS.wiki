@@ -46,6 +46,6 @@ LayerJS writting in plain JavaScript. The goal would be to convert the existing 
 
 ## Idea 5: A Grid Layout ##
 
-LayerJS has multiple layout's that can be used to show a view in it's layer. A layout that is still missing is the Grid layout. With this layout, all the views within a layer can be shown in a grid. Each view can be configured to be shown at a specific location (column, row) or in a free flow in the grid.
+LayerJS has multiple layout's that can be used to show a view in it's layer. A layout that is still missing is the Grid layout. With this layout, all the views within a layer can be shown in a grid. Each view can be configured to be shown at a specific location (combination column and row = grid item) or in a free flow in the grid. The size of each view will be adapted to the size of it's grid item. A grid item can contain multiple rows or columns (think colspan and rowspan).
 
-The goal will be to implement this Grid layout into LayerJS so that i can be used.
+The goal will be to implement this Grid layout into LayerJS so that it can be used.
