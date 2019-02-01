@@ -10,7 +10,7 @@ Checkout our [How to apply](GSoC_2019_How_To_Apply) guide.
 
 Angular is a TypeScript-based open-source front-end web application framework led by the Angular Team at Google and by a community of individuals and corporations. Angular is a complete rewrite from the same team that built AngularJS. Angular combines declarative templates, dependency injection, end to end tooling, and integrated best practices to solve development challenges. Angular empowers developers to build applications that live on the web, mobile, or the desktop.
 
-The idea is to integrate layerJS into Angular. We want to introduce the layout and concepts (stage, layer, frame) into Angular. There are 2 ways we think that this would be possible.
+The idea is to integrate layerJS into Angular. We want to introduce the layout and concepts (stage, layer, frame) of layerJS into Angular. There are 2 ways we think that this would be possible.
 
 The first way is to create a layerJS version of the router-outlet component. This way, we can use the existing routing system of Angular and only change the way how the components are getting shown. The layerJS outlet would actually act as a layerJS stage or layer where 1 or more frames would be shown. Then we could also create Stage/Layer/Frame components to make layerJS easier to use for Angular developers.
 
