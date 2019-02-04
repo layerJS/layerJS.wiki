@@ -62,11 +62,26 @@ This layout will be similar but different than the static layout with CSS grid d
 
 Altogether, the grid layout may have additional merits above the static layout, but we probably won't support both during this summer of code.
 
-## Idea 6: Refactor state and transitions
+## Idea 6: Refactor state and transitions / layerJS 2
 
-State in layerJS defines which Frame is in which layer/stage and which frames are shown/active. Currently this information is kept in a data structure and needs to be kept in sync with the DOM. We think however, that we could merely rely on DOM since looking up the elements 
+State in layerJS defines which Frame is in which layer/stage and which frames are shown/active. Currently this information is kept in a data structure and needs to be kept in sync with the DOM. However, we think, that we could merely rely on DOM since looking up the elements today only takes a few milliseconds. 
 
-## Idea 6: Wordpress theme support ##
+In order to trigger transitions, state change requests like the following:
+```
+state.transitionTo([
+  'slider.slide1',
+  'menulayer.!none'
+]);
+```
+need to be resolved based on the current DOM state (find layer 'slider' and the frame 'slide1' and then activate this frame and hide all frames in the layer 'menulayer'). 
+
+The state's transitionTo() method will resolve the above request and calculate which frames need to transform where and hence calculate the next state. At the same time a number of frames animations need to be calculated to visualize the state transition.
+
+Currently, transition are layer based. However, with new features like static layout and interstage transitions we would like to refactor to frame based animation, where a state transition triggers a number of frame transitions, where each frame has a starting layer, a starting position, an ending layer and a ending position. As the other frames in a layer may react to the state change of another frame, a frame transition may trigger a number of dependent frame transitions.
+
+This idea is probably the hardest task, but also the most rewarding. It will change the core of layerJS. You will be working on that core, creating an universal composition and navigation library that can drive future user interfaces of the web. This will be the basis for layerJS 2.
+
+## Idea 7: Wordpress theme support ##
 
 Wordpress is one of the most used hosting platforms for websites. It would be great for Wordpress developers to pep up their themes with some layerJS interactivity. 
 
@@ -74,16 +89,12 @@ The goal will be to create a sample wordpress theme that takes advantage of laye
 
 This should be done without modifying wordpress itself, but rather by injecting layerJS and glue code into the theme.
 
-## Idea 7: TypeScript conversion ##
+## Idea 8: TypeScript conversion ##
 
 TypeScript is designed for development of large applications and transcompiles to JavaScript. As TypeScript is a superset of JavaScript, existing JavaScript programs are also valid TypeScript programs. TypeScript may be used to develop JavaScript applications for both client-side and server-side (Node.js) execution. TypeScript supports definition files that can contain type information of existing JavaScript libraries, much like C++ header files can describe the structure of existing object files. This enables other programs to use the values defined in the files as if they were statically typed TypeScript entities.
 
 LayerJS writting in plain JavaScript. The goal would be to convert the existing JavaScript codebase to a TypeScript codebase. This would make the LayerJS code mucher cleaner and clearer so that is can be easier to use in other TypeScript based applications.
 
-## Idea 8: More Layer Layouts ##
+## Idea 9: More Layer Layouts ##
 
-Transitions occur between frames of the same layer. Currently, layerJS support only transition involving two frames. For that the new frame will be placed on the transitions starting position and both frames will be animated until they reach the transitions final positions. 
-
-layerJS is extensible supporting layout engines for layers. Such layouts can modify the positions (or 3d transforms) of all frames in a layer during transitions. 
-
-One possibility is to create a cover flow where frames are shown in a 3D stack with the current frame in the foreground. Transitions will then flip through the stack to the target frame animating all other frames as well.
+Layouts have been explained in idea 4 & 5. Feel free to propose more layouts, for example a cover flow layout or a stack layout. Please note, that we probably won't choose this idea on its own but it may be a good extension if you get through one of the other tasks quite quickly.
