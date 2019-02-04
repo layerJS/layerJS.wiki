@@ -8,13 +8,13 @@ Checkout our [How to apply](GSoC_2019_How_To_Apply) guide.
 
 ## Idea 1: Angular integration ##
 
-Angular is a TypeScript-based open-source front-end web application framework led by the Angular Team at Google and by a community of individuals and corporations. Angular is a complete rewrite from the same team that built AngularJS. Angular combines declarative templates, dependency injection, end to end tooling, and integrated best practices to solve development challenges. Angular empowers developers to build applications that live on the web, mobile, or the desktop.
+Angular is a TypeScript-based open-source front-end web application framework. Angular combines declarative templates, dependency injection, end to end tooling, and integrated best practices to solve development challenges. Angular empowers developers to build applications that live on the web, mobile, or the desktop.
 
-The idea is to integrate layerJS into Angular. We want to introduce the layout and concepts (stage, layer, frame) of layerJS into Angular. There are 2 ways we think that this would be possible.
+The idea is to integrate layerJS into Angular. We want to make the layerJS concepts (stage, layer, frame) available to Angular developers. There are 2 ways we think that this would be possible.
 
-The first way is to create a layerJS version of the router-outlet component. This way, we can use the existing routing system of Angular and only change the way how the components are getting shown. The layerJS outlet would actually act as a layerJS stage or layer where 1 or more frames would be shown. Then we could also create Stage/Layer/Frame components to make layerJS easier to use for Angular developers.
+The first way is to create a layerJS version of the router-outlet component. This way, we can use the existing routing system of Angular and only change the way how the components are getting shown. The layerJS outlet would actually act as a layerJS stage where 1 or more frames would be shown. As frames you could use basically any Angular component (as you would do with a regular router-outlet), it just needs special layerJS HTML attributes to define how transitions should work.
 
-The second way is to completly disable the routing mechanisme of Angular and use the build-in routing system of layerJS. This would mean the layerJS would need to be able to detect if it is being used with Angular. LayerJs would also need to activate Angular in order to show the Angular application it's components. 
+The second way is to use the layerJS routing mechanism instead of Angular mechanism. This would in principle work out of the box as long as all frame components are present from the beginning on. For components that are dynamically created, a loading mechanism needs to be implemented that instantiates the Angular component and adds it to the layerJS layer.
 
 ## Idea 2: Advanced navigation gestures ##
 
