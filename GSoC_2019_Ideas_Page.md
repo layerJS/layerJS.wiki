@@ -48,6 +48,9 @@ should become:
 
 ## Idea 4: Static Layout (FLIP Technique)
 
+LayerJS layouts define how one or more frames are shown in a stage. Currently slide layout (fit active frame to stage, hide all others) and canvas layout (show all frames at fixed positions and zoom to active frame) are supported. Both positions frames by explicitly setting the frame positions and it dimensions.
+
+
 Here the idea is to create a layout, where frames are not positioned by layerJS but by classical HTML rules. The principal question is, why would we need layerJS at all, if the positioning is done by HTML anyway. The point is, that transitions should still work. So it should be possible to show and hide the frames using layerJS and interstage transitions (sending frames to another layer) should works as well. 
 
 Since the transition needs a pre- and a post-position, we need to use the [FLIP Technique](https://css-tricks.com/animating-layouts-with-the-flip-technique/) to determine the position that is defined by classical HTML rules. 
