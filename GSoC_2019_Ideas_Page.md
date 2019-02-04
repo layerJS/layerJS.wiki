@@ -48,20 +48,23 @@ should become:
 
 ## Idea 4: Static Layout (FLIP Technique)
 
-LayerJS layouts define how one or more frames are shown in a stage. Currently slide layout (fit active frame to stage, hide all others) and canvas layout (show all frames at fixed positions and zoom to active frame) are supported. Both positions frames by explicitly setting the frame positions and it dimensions.
+LayerJS layouts define how one or more frames are shown in a stage. Currently the "slide layout" (fit active frame to stage, hide all others) and the "canvas layout" (show all frames at fixed positions and zoom to active frame) are supported. Both position frames by explicitly setting the frame positions and dimensions.
 
-The static layout should let the browser define the position of the frames based on regular 
-Here the idea is to create a layout, where frames are not positioned by layerJS but by classical HTML rules. The principal question is, why would we need layerJS at all, if the positioning is done by HTML anyway. The point is, that transitions should still work. So it should be possible to show and hide the frames using layerJS and interstage transitions (sending frames to another layer) should works as well. 
+The static layout shall let the browser define the positions of the frames based on regular layout rules. So for example frames can be arranged using a CSS grid or flex layout. But if a frame is sent to such a layer or is shown/hidden, the final positions can't actually be calculated by layerJS, but actually need to be measured from the layout the browser will create. The only way to do this is using the [FLIP Technique](https://css-tricks.com/animating-layouts-with-the-flip-technique/)
 
-Since the transition needs a pre- and a post-position, we need to use the [FLIP Technique](https://css-tricks.com/animating-layouts-with-the-flip-technique/) to determine the position that is defined by classical HTML rules. 
-
-With this layout type we can for example use CSS grids to show frames in a grid and then use layerJS transitions to hide / show certain frames or move them to a full screen layer.
+The implementation will need to go very deep into layerJS transition functions, so the task can be hard. But in the end, this layout will be very flexible and will reduce the need for further custom layouts strongly. 
 
 ## Idea 5: A Grid Layout ##
 
-LayerJS has multiple layout's that can be used to show a view in it's layer. A layout that is still missing is the Grid layout. With this layout, all the views within a layer can be shown in a grid. Each view can be configured to be shown at a specific location (combination column and row = grid item) or in a free flow in the grid. The size of each view will be adapted to the size of it's grid item. A grid item can contain multiple rows or columns (think colspan and rowspan).
+An important layout is the Grid layout. With this layout, all the views within a layer will be shown in a grid. Each view can be configured to be shown at a specific location (combination column and row = grid item) or in a free flow in the grid. The size of each view will be adapted to the size of it's grid item. A grid item can contain multiple rows or columns (think colspan and rowspan).
 
-The goal will be to implement this Grid layout into LayerJS so that it can be used.
+This layout will be similar but different than the static layout with CSS grid described above. Here, layerJS will calculate the frame positions in advance and hence doesn't need the FLIP technique. Also, layerJS can use the layerJS fitting modes to place a frame into a particular grid position (FLIP wouldn't). 
+
+Altogether, the grid layout may have additional merits above the static layout, but we probably won't support both during this summer of code.
+
+## Idea 6: Refactor state and transitions
+
+State in layerJS defines which Frame is in which layer/stage and which frames are shown/active. Currently this information is kept in a data structure and needs to be kept in sync with the DOM. We think however, that we could merely rely on DOM since looking up the elements 
 
 ## Idea 6: Wordpress theme support ##
 
