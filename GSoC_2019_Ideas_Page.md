@@ -16,19 +16,35 @@ The first way is to create a layerJS version of the router-outlet component. Thi
 
 The second way is to use the layerJS routing mechanism instead of Angular mechanism. This would in principle work out of the box as long as all frame components are present from the beginning on. For components that are dynamically created, a loading mechanism needs to be implemented that instantiates the Angular component and adds it to the layerJS layer.
 
-## Idea 2: Advanced navigation gestures ##
+## Idea 2: Natural navigation gestures ##
 
 layerJS supports triggering frame transitions through gestures. Examples are pulling in a menu from the top or switching through app screens with left and right swipes. 
 
-Currently the gesture will trigger the transition which is then executed from start to end. In future we would like to support "parametric" transitions. Here a finger movement would start the transition, but the animation would closely follow the finger. In particular if the finger stops, the animation would stop as well. This would allow the user to stop and even reverse/abort the transition.
+Currently the gesture will trigger the transition which is then executed from start to end. In future we would like to support "parametric" transitions. Here, a finger movement would start the transition, but the animation would closely follow the finger. In particular if the finger stops, the animation would stop as well. This would allow the user to stop and even reverse/abort the transition.
 
-In order to do this, the transitions must be parameterised. This means the transitions pre-position and post-position are calculated and a function is defined which interpolates between the two positions. Then the gesture progression is used as a parameter for this function.
+In order to do this, the transitions must be parameterised. This means the transitions pre-position and post-positions are calculated and a function is defined which interpolates between the two positions. Then the gesture progression is used as a parameter for this function.
 
 ## Idea 3: Simplification of Stage-Layer-Frame hierarchy
 
-Currently layerJS requires as stage to have at least on layer. So the minimum set of elements to have a layerJS transition is a stage, a layer and a frame. However, for simple cases (where only one layer is needed), the layer wouldn't be needed.
+Currently layerJS requires as stage to have at least one layer. So the minimum set of elements to have a layerJS transition is a stage, a layer and a frame. However, for simple cases (where only one layer is needed), the layer wouldn't be needed at all.
 
 The idea is to unify the code for stage and layer and then to allow a single stage element to take over the functions of the stage and the layer at the same time.
+
+```
+<stage>
+  <layer>
+    <frame id="frame1"><frame/>
+    <frame id="frame2"><frame/>
+  <layer/>
+<stage/>
+```
+should become:
+```
+<stage>
+  <frame id="frame1"><frame/>
+  <frame id="frame2"><frame/>
+<stage/>
+```
 
 ## Idea 4: Static Layout (FLIP Technique)
 
