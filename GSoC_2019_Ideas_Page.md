@@ -81,7 +81,7 @@ Currently, transition are layer based. However, with new features like static la
 
 This idea is probably the hardest task, but also the most rewarding. It will change the core of layerJS. You will be working on that core, creating an universal composition and navigation library that can drive future user interfaces of the web. This will be the basis for layerJS 2.
 
-## Idea 7: 3d Transitions / More Layer Layouts ##
+## Idea 7: 3D Transitions / More Layer Layouts ##
 
 Layouts have been explained in idea 4 & 5. Feel free to propose more layouts, for example a 3D cover flow layout or a stack layout. Please note, that we probably won't choose this idea on its own but it may be a good extension if you get through one of the other tasks quite quickly.
 
