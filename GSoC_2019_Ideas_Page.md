@@ -81,7 +81,11 @@ Currently, transition are layer based. However, with new features like static la
 
 This idea is probably the hardest task, but also the most rewarding. It will change the core of layerJS. You will be working on that core, creating an universal composition and navigation library that can drive future user interfaces of the web. This will be the basis for layerJS 2.
 
-## Idea 7: Wordpress theme support ##
+## Idea 7: 3d Transitions / More Layer Layouts ##
+
+Layouts have been explained in idea 4 & 5. Feel free to propose more layouts, for example a 3D cover flow layout or a stack layout. Please note, that we probably won't choose this idea on its own but it may be a good extension if you get through one of the other tasks quite quickly.
+
+## Idea 8: Wordpress theme support ##
 
 Wordpress is one of the most used hosting platforms for websites. It would be great for Wordpress developers to pep up their themes with some layerJS interactivity. 
 
@@ -89,12 +93,9 @@ The goal will be to create a sample wordpress theme that takes advantage of laye
 
 This should be done without modifying wordpress itself, but rather by injecting layerJS and glue code into the theme.
 
-## Idea 8: TypeScript conversion ##
+## Idea 9: TypeScript conversion ##
 
 TypeScript is designed for development of large applications and transcompiles to JavaScript. As TypeScript is a superset of JavaScript, existing JavaScript programs are also valid TypeScript programs. TypeScript may be used to develop JavaScript applications for both client-side and server-side (Node.js) execution. TypeScript supports definition files that can contain type information of existing JavaScript libraries, much like C++ header files can describe the structure of existing object files. This enables other programs to use the values defined in the files as if they were statically typed TypeScript entities.
 
-LayerJS writting in plain JavaScript. The goal would be to convert the existing JavaScript codebase to a TypeScript codebase. This would make the LayerJS code mucher cleaner and clearer so that is can be easier to use in other TypeScript based applications.
+LayerJS is written in plain JavaScript. The goal would be to convert the existing JavaScript codebase to a TypeScript codebase. This would make the LayerJS code much cleaner and clearer so that is can be easier to use in other TypeScript based applications.
 
-## Idea 9: More Layer Layouts ##
-
-Layouts have been explained in idea 4 & 5. Feel free to propose more layouts, for example a cover flow layout or a stack layout. Please note, that we probably won't choose this idea on its own but it may be a good extension if you get through one of the other tasks quite quickly.
