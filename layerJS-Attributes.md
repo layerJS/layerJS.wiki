@@ -224,6 +224,8 @@ The height of the stage will be adapted to the height of the layer. This attribu
 
 ### Canvas layout
 
+The Canvas layout allows placing (rotated or scaled) frames arbitrarily on an "infinite" canvas. Then the user can navigate between those frames by zooming into those frames, resulting in panning, zooming and rotating transitions. 
+
 <table>
 <thead>
 <tr>
