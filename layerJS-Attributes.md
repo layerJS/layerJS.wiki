@@ -113,7 +113,7 @@ Specify the transition type. This is dependent on the layout (see next section).
 For the slide layout:<b>left, right, up, down, fade, blur, zoomin, zoomout, slideOverLeft, slideOverRight, slideOverUp, slideOverDown, none, default</b>. Default is a left transition<br>
 For the canvas layout: <b>default</b>. Default is a motion that "zooms" to the position of the new active frame.<br>
 Note: If you specify the transition on the frame and two frames have different transitions, the old frame will move out with its own transition, while the new active frame will move in with its transition.<br>
-Note: You can also specify the transition in the [link](Links).
+Note: You can also specify the transition in the link.
 </td>
 </tr>
 <tr>
@@ -215,6 +215,28 @@ The width of the stage will be adapted to the width of the layer. This attribute
 <tr>
 <td colspan="4">
 The height of the stage will be adapted to the height of the layer. This attributes contains the name of the layer whose height we need to adapt.
+</td>
+</tr>
+<tr>
+<td>lj-no-url</td>
+<td align="center"></td>
+<td align="center">X</td>
+<td align="center"></td>
+</tr>
+<tr>
+<td colspan="4">
+Will not show the state of the layer in the URL. Useful for menus, etc. which would otherwise pollute the URL once the non-default frame (e.g. #menuopen) is triggered.
+</td>
+</tr>
+<tr>
+<td>lj-no-link</td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center"></td>
+</tr>
+<tr>
+<td colspan="4">
+This attribute should be entered to any link that links to pages on the same domain, but shouldn't be handled by the layerJS router.
 </td>
 </tr>
 </tbody>
