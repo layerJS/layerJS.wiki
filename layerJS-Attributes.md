@@ -30,7 +30,7 @@ Note: CSS properties take precedence before HTML attributes.
 
 ## List of attributes
 
-The different attributes and their functions are defined below. Each attribute can be used in the `data-lj-` or `lj-`form in HTML or in the `--lj-` form in CSS. For simplicity the table below only shows the `lj-`form.
+The different attributes and their functions are defined below. Each attribute can be used in the `data-lj-*` or `lj-*`form in HTML or in the `--lj-*` form in CSS. For simplicity the table below only shows the `lj-`form.
 
 <table>
 <thead>
