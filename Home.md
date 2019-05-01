@@ -45,8 +45,8 @@ The following example HTML document will create a slider that can be controlled 
 ```
 <html>
 <head>
-  <script src="http://cdn.layerjs.org/libs/layerjs/layerjs-0.5.2.min.js"></script>
-  <link href="http://cdn.layerjs.org/libs/layerjs/layerjs-0.5.2.css" type="text/css" rel="stylesheet" />
+  <script src="http://cdn.layerjs.org/libs/layerjs/layerjs-0.6.2.min.js"></script>
+  <link href="http://cdn.layerjs.org/libs/layerjs/layerjs-0.6.2.css" type="text/css" rel="stylesheet" />
 </head>
 <body>
   <div lj-type="stage" style="width:100%; height:500px">
