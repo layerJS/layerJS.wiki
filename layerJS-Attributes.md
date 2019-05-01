@@ -108,7 +108,7 @@ Disables scrolling even if it would occur if one of the frame dimension is large
 <td align="center">X</td>
 </tr>
 <tr>
-<td colspan="4">
+<td colspan="4" markdown="1">
 Specify the transition type. This is dependent on the layout (see next section). <br>
 For the slide layout:<b>left, right, up, down, fade, blur, zoomin, zoomout, slideOverLeft, slideOverRight, slideOverUp, slideOverDown, none, default</b>. Default is a left transition<br>
 For the canvas layout: <b>default</b>. Default is a motion that "zooms" to the position of the new active frame.<br>
