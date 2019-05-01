@@ -26,8 +26,8 @@ layerJS can be completely controlled by pure HTML. It is controlled by [HTML att
 
 layerJS can be included into your site from our CDN. Simply include the following tags into the head of your HTML document.
 ```
-<script src="http://cdn.layerjs.org/libs/layerjs/layerjs-0.5.2.min.js"></script>
-<link href="http://cdn.layerjs.org/libs/layerjs/layerjs-0.5.2.css" type="text/css" rel="stylesheet" />
+<script src="http://cdn.layerjs.org/libs/layerjs/layerjs-0.6.2.min.js"></script>
+<link href="http://cdn.layerjs.org/libs/layerjs/layerjs-0.6.2.css" type="text/css" rel="stylesheet" />
 ```
 If you would like to use the libraries locally, download them from the above urls and link them locally in your HTML.
 
