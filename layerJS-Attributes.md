@@ -275,25 +275,14 @@ Specifies the X coordinate of a view on the infinite canvas. This CANNOT be done
 Specifies the Y coordinate of a view on the infinite canvas. This CANNOT be done by CSS.</td>
 </tr>
 <tr>
-<td>lj-scale-x</td>
+<td>lj-scale</td>
 <td align="center"></td>
 <td align="center"></td>
 <td align="center">X</td>
 </tr>
 <tr>
 <td colspan="4">
-Specifies how much the width of the frame should be scaled.
-</td>
-</tr>
-<tr>
-<td>lj-scale-y</td>
-<td align="center"></td>
-<td align="center"></td>
-<td align="center">X</td>
-</tr>
-<tr>
-<td colspan="4">
-Specifies how much the width of the frame should be scaled.
+Specifies how much the frame should be scaled.
 </td>
 </tr>
 <tr>
