@@ -52,3 +52,7 @@ When you scroll or swipe in a frame and you hit the border of that frame, the la
     Lorem ipsum dolor sit amet, consectetur adipiscing elit. Praesent eget est sed odio facilisis dapibus at ut nisl. Quisque purus mi, laoreet nec orci in, finibus finibus metus. Maecenas vel pretium dolor.
   </div>
 ```
+
+If `lj-neighbors.*` directly specifies a frame name layerJS automatically creates the correct transition type (left, right, up, down) such that the frame animations proceeds in the correct direction.
+
+You can also specify the link notation. The allows you to use the full flexibility of the hash router, including triggering multiple transitions at once. 
