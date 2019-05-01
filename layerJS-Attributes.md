@@ -113,7 +113,7 @@ Specify the transition type. This is dependent on the layout (see next section).
 For the slide layout:<b>left, right, up, down, fade, blur, zoomin, zoomout, slideOverLeft, slideOverRight, slideOverUp, slideOverDown, none, default</b>. Default is a left transition<br>
 For the canvas layout: <b>default</b>. Default is a motion that "zooms" to the position of the new active frame.<br>
 Note: If you specify the transition on the frame and two frames have different transitions, the old frame will move out with its own transition, while the new active frame will move in with its transition.<br>
-Note: You can also specify the transition in the link.
+Note: You can also specify the transition in the [link](Links).
 </td>
 </tr>
 <tr>
