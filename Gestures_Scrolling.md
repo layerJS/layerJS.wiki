@@ -55,4 +55,4 @@ When you scroll or swipe in a frame and you hit the border of that frame, the la
 
 If `lj-neighbors.*` directly specifies a frame name layerJS automatically creates the correct transition type (left, right, up, down) such that the frame animations proceeds in the correct direction.
 
-You can also specify the link notation. The allows you to use the full flexibility of the hash router, including triggering multiple transitions at once. 
+You can also specify the [link](Links) notation. The allows you to use the full flexibility of the hash router, including triggering multiple transitions at once, e.g. `lj-neighbors.r="#frame2;background-layer.!none&p=fade"`
