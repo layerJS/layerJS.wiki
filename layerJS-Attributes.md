@@ -242,7 +242,7 @@ The height of the stage will be adapted to the height of the layer. This attribu
 </tr>
 <tr>
 <td colspan="4">
-Specifies the width of a view. This can also be done by CSS.</td>
+Specifies the width of a view. This can also be done by CSS `width`.</td>
 </tr>
 <tr>
 <td>lj-height</td>
@@ -252,7 +252,7 @@ Specifies the width of a view. This can also be done by CSS.</td>
 </tr>
 <tr>
 <td colspan="4">
-Specifies the height of a view. This can also be done by CSS.</td>
+Specifies the height of a view. This can also be done by CSS `height`.</td>
 </tr>
 <tr>
 <td>lj-x</td>
@@ -262,7 +262,7 @@ Specifies the height of a view. This can also be done by CSS.</td>
 </tr>
 <tr>
 <td colspan="4">
-Specifies the X coordinate of a view on the infinite canvas. This CANNOT be done by CSS.</td>
+Specifies the X coordinate of a view on the infinite canvas. This is preferred over setting the position using CSS top/left as this will be overwritten by layerjs and may lead to race conditions. Note: units (like `vw, em` etc.) are allowed.</td>
 </tr>
 <tr>
 <td>lj-y</td>
@@ -272,7 +272,7 @@ Specifies the X coordinate of a view on the infinite canvas. This CANNOT be done
 </tr>
 <tr>
 <td colspan="4">
-Specifies the Y coordinate of a view on the infinite canvas. This CANNOT be done by CSS.</td>
+Specifies the Y coordinate of a view on the infinite canvas. This is preferred over setting the position using CSS top/left as this will be overwritten by layerjs and may lead to race conditions. Note: units (like `vw, em` etc.) are allowed.</td>
 </tr>
 <tr>
 <td>lj-scale</td>
